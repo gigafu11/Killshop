@@ -48,7 +48,9 @@ public final class ServerEvents {
         if (lastOwners != null) {
             for (ServerPlayer p : server.getPlayerList().getPlayers()) {
                 if (p.level().dimension() != Level.OVERWORLD || !p.isAlive() || p.isSpectator()) continue;
-                long chunk = new ChunkPos(p.blockPosition()).toLong();
+                // Ключ такой же, как у Kill Counter (ChunkKey.of): X в старших битах, Z в младших.
+                ChunkPos pos = new ChunkPos(p.blockPosition());
+                long chunk = ((long) pos.x << 32) | (pos.z & 0xFFFFFFFFL);
                 Integer owner = now.get(chunk);
                 if (owner == null || owner.equals(lastOwners.get(chunk))) continue;
                 if (owner == Bridge.team(server, p.getUUID())) reward(p, Catalog.settings().captureReward, "за захват");

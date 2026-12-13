@@ -1,0 +1,136 @@
+package com.killshop;
+
+import com.google.gson.Gson;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.TagParser;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.fml.loading.FMLPaths;
+import net.minecraftforge.registries.ForgeRegistries;
+
+import java.io.InputStream;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.*;
+
+public final class Catalog {
+    public static class Settings {
+        public int startBalance = 500;
+        public int killReward = 150;
+        public int captureReward = 250;
+        public int taczAmmoCount = 30;
+        public int taczAmmoPrice = 60;
+    }
+
+    /** Одна строка config/killshop/catalog.json */
+    public static class Entry {
+        public String category;            // weapon, ammo, armor, vehicle, food, gear
+        public String faction = "all";     // rubezh, egida, all
+        public String type = "item";       // item, gun (TaCZ), vehicle (Superb Warfare)
+        public String id;                  // можно "мод1:предмет|мод2:предмет"
+        public String nbt;
+        public int count = 1;
+        public int price;
+        public boolean enabled = true;
+    }
+
+    private static class File {
+        Settings settings = new Settings();
+        List<Entry> items = new ArrayList<>();
+    }
+
+    /** Готовый товар: то, что реально есть в установленных модах. */
+    public record Offer(String key, String category, int price, ItemStack stack, int count, String ammoKey) {}
+
+    private static File file;
+
+    public static Settings settings() {
+        if (file == null) reload();
+        return file.settings;
+    }
+
+    public static void reload() {
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog.json");
+        try {
+            if (!Files.exists(path)) {
+                Files.createDirectories(path.getParent());
+                try (InputStream in = Catalog.class.getResourceAsStream("/killshop/catalog.json")) {
+                    Files.copy(in, path);
+                }
+            }
+            try (Reader r = Files.newBufferedReader(path, StandardCharsets.UTF_8)) {
+                file = new Gson().fromJson(r, File.class);
+            }
+        } catch (Exception e) {
+            System.err.println("[killshop] Ошибка в catalog.json: " + e);
+            if (file == null) file = new File();
+        }
+    }
+
+    /** Товары, доступные фракции (0 = Рубеж, 1 = Эгида). */
+    public static Map<String, Offer> offers(int team) {
+        settings();
+        Map<String, Offer> out = new LinkedHashMap<>();
+        if (team != 0 && team != 1) return out;
+        String faction = team == 0 ? "rubezh" : "egida";
+        List<Offer> ammo = new ArrayList<>();
+        for (int i = 0; i < file.items.size(); i++) {
+            Entry e = file.items.get(i);
+            if (e == null || !e.enabled || e.price < 0 || e.id == null || e.category == null) continue;
+            if (!"all".equals(e.faction) && !faction.equals(e.faction)) continue;
+            try {
+                ItemStack stack = build(e);
+                if (stack.isEmpty()) continue;
+                String ammoKey = "";
+                if ("gun".equals(e.type)) {
+                    ResourceLocation ammoId = TaczCompat.ammoId(new ResourceLocation(e.id));
+                    if (ammoId != null) {
+                        ammoKey = "ammo/" + ammoId;
+                        String k = ammoKey;
+                        if (ammo.stream().noneMatch(o -> o.key().equals(k))) {
+                            ItemStack a = TaczCompat.ammoStack(ammoId);
+                            if (!a.isEmpty()) ammo.add(new Offer(k, "ammo", file.settings.taczAmmoPrice, a, file.settings.taczAmmoCount, ""));
+                        }
+                    }
+                }
+                String key = i + "/" + e.id;
+                out.put(key, new Offer(key, e.category, e.price, stack, Math.max(1, e.count), ammoKey));
+            } catch (Exception ex) {
+                System.err.println("[killshop] Пропущен товар " + e.id + ": " + ex.getMessage());
+            }
+        }
+        ammo.forEach(o -> out.put(o.key(), o));
+        return out;
+    }
+
+    private static ItemStack build(Entry e) throws Exception {
+        if ("gun".equals(e.type)) return TaczCompat.gunStack(new ResourceLocation(e.id));
+        if ("vehicle".equals(e.type)) {
+            if (EntityType.byString(e.id).isEmpty()) return ItemStack.EMPTY;
+            ItemStack s = item("superbwarfare:container");
+            if (s.isEmpty()) return s;
+            CompoundTag data = new CompoundTag();
+            data.putString("EntityType", e.id);
+            data.putString("id", "superbwarfare:container");
+            s.addTagElement("BlockEntityTag", data);
+            return s;
+        }
+        for (String id : e.id.split("\\|")) {
+            ItemStack s = item(id);
+            if (!s.isEmpty()) {
+                if (e.nbt != null && !e.nbt.isEmpty()) s.setTag(TagParser.parseTag(e.nbt));
+                return s;
+            }
+        }
+        return ItemStack.EMPTY;
+    }
+
+    static ItemStack item(String id) {
+        ResourceLocation rl = new ResourceLocation(id);
+        return ForgeRegistries.ITEMS.containsKey(rl) ? new ItemStack(ForgeRegistries.ITEMS.getValue(rl)) : ItemStack.EMPTY;
+    }
+}

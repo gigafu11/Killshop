@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="killshop"
+version="1.0.0"
+displayName="Kill Counter: Военный магазин"
+description='''Военный магазин фракций для Kill Counter. Нужен на сервере и у всех игроков.'''
+
+[[dependencies.killshop]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.killshop]]
+    modId="killcounter"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"

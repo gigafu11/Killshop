@@ -1,0 +1,1190 @@
+{
+ "settings": {
+  "startBalance": 500,
+  "killReward": 150,
+  "captureReward": 250,
+  "taczAmmoCount": 30,
+  "taczAmmoPrice": 60
+ },
+ "items": [
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:vityas",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:aks74u",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:saiga9",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak74",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak74m",
+   "count": 1,
+   "price": 1000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak12",
+   "count": 1,
+   "price": 1300,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak15",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak308",
+   "count": 1,
+   "price": 1700,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak9",
+   "count": 1,
+   "price": 1300,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:saiga12",
+   "count": 1,
+   "price": 1100,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:rpk_74m",
+   "count": 1,
+   "price": 1600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:rpk16",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:dragonuv_svd",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:dragonuv_svdm",
+   "count": 1,
+   "price": 2200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:glock_18c",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m17",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk23",
+   "count": 1,
+   "price": 350,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:hk_mp5k",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mp7",
+   "count": 1,
+   "price": 800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ump9",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:colt_933",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m16a3",
+   "count": 1,
+   "price": 1000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:g36",
+   "count": 1,
+   "price": 1100,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk18",
+   "count": 1,
+   "price": 1300,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:hk416c",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:hk417",
+   "count": 1,
+   "price": 1700,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:scar_sbr",
+   "count": 1,
+   "price": 1600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:sr16",
+   "count": 1,
+   "price": 1300,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m870t",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:scar_hamr",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:msr",
+   "count": 1,
+   "price": 2200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ai_awp",
+   "count": 1,
+   "price": 2600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m82a2",
+   "count": 1,
+   "price": 3500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m320t",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:mp_443",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:sks",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:mosin_nagant",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:rpk",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:svd",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:rpg",
+   "count": 1,
+   "price": 2500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:igla_9k38",
+   "count": 1,
+   "price": 3000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:glock_17",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:mk_14",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_79",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:knife",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:hand_grenade",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:rgo_grenade",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:m18_smoke_grenade",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:handgun_ammo",
+   "count": 30,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:rifle_ammo",
+   "count": 30,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:shotgun_ammo",
+   "count": 30,
+   "price": 50,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:sniper_ammo",
+   "count": 30,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:heavy_ammo",
+   "count": 30,
+   "price": 120,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:grenade_40mm",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_shell_ap",
+   "count": 4,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_shell_he",
+   "count": 4,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_shell_ap",
+   "count": 2,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_shell_he",
+   "count": 2,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_anti_ground_missile",
+   "count": 2,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_anti_air_missile",
+   "count": 2,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_rocket",
+   "count": 2,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:rpg_rocket_standard",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:rpg_rocket_tbg",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmet_6b_47emr_helmet|mm_armor:helmet_6b_47emr_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:emruniform_chestplate|mm_armor:emruniform_chestplate",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:vest_6b_23_chestplate|mm_armor:vest_6b_23_chestplate",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:emruniform_leggings|mm_armor:emruniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:blackboots_boots|mm_armor:blackboots_boots",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "survivorsarsenal:military_backpack_green",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmetlshzemr_helmet|mm_armor:helmetlshzemr_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:gorkauniform_chestplate|mm_armor:gorkauniform_chestplate",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:vest_6b_45upgraded_chestplate|mm_armor:vest_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "miklos_military_armor_r:gorkauniform_leggings|mm_armor:gorkauniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmetmichmulticam_helmet|mm_armor:helmetmichmulticam_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:acuuniform_chestplate|mm_armor:acuuniform_chestplate",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:multicamplatecarrier_chestplate|mm_armor:multicamplatecarrier_chestplate",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:acuuniform_leggings|mm_armor:acuuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:blackboots_boots|mm_armor:blackboots_boots",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "survivorsarsenal:military_backpack_desert",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmetfastblacknvg_helmet|mm_armor:helmetfastblacknvg_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:csouuniform_chestplate|mm_armor:csouuniform_chestplate",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:iotvvestmulticamupgraded_chestplate|mm_armor:iotvvestmulticamupgraded_chestplate",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "miklos_military_armor_r:csouuniform_leggings|mm_armor:csouuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "survivorsarsenal:military_backpack_black",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "vehicle",
+   "id": "superbwarfare:bmp_2",
+   "count": 1,
+   "price": 5000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "vehicle",
+   "id": "superbwarfare:t_90a",
+   "count": 1,
+   "price": 9000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "vehicle",
+   "id": "superbwarfare:mi_28",
+   "count": 1,
+   "price": 12000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "vehicle",
+   "id": "superbwarfare:type_63",
+   "count": 1,
+   "price": 3500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "vehicle",
+   "id": "superbwarfare:m_1a_2",
+   "count": 1,
+   "price": 9000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "vehicle",
+   "id": "superbwarfare:tow",
+   "count": 1,
+   "price": 3000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "vehicle",
+   "id": "superbwarfare:truck",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "vehicle",
+   "id": "superbwarfare:sodayo_pick_up",
+   "count": 1,
+   "price": 1200,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "vehicle",
+   "id": "superbwarfare:sodayo_pick_up_hmg",
+   "count": 1,
+   "price": 2500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "vehicle",
+   "id": "superbwarfare:speedboat",
+   "count": 1,
+   "price": 2000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:launcher",
+   "count": 1,
+   "price": 800,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:shahed_terminal",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:shahed_136",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:jet_shahed",
+   "count": 1,
+   "price": 2500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:molniya_drone",
+   "count": 1,
+   "price": 900,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "skyfront:kvn_drone_500",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:launcher",
+   "count": 1,
+   "price": 800,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:shahed_terminal",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:bayraktar_drone",
+   "count": 1,
+   "price": 5000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:flamingo_launcher",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:flamingo",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "egida",
+   "type": "item",
+   "id": "skyfront:interceptor_drone",
+   "count": 1,
+   "price": 800,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:fpv_drone",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "vehicle",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:drone",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:bread",
+   "count": 8,
+   "price": 20,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:cooked_beef",
+   "count": 8,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:cooked_porkchop",
+   "count": 8,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:cooked_chicken",
+   "count": 8,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:golden_carrot",
+   "count": 8,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:golden_apple",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:monitor",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medical_kit",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:repair_tool",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:parachute",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:thermal_imaging_goggles",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:military_shovel",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_battery_pack",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_battery_pack",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:detonator",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:claymore_mine",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:tm_62",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:defuser",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:drone_detector",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:reb",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:shahed_radar",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:siren",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "skyfront:fuel_canister",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  }
+ ]
+}

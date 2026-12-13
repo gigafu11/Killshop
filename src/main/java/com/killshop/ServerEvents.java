@@ -77,6 +77,14 @@ public final class ServerEvents {
                     c.getSource().sendSuccess(() -> Component.literal("Каталог перечитан"), true);
                     return 1;
                 }))
+                .then(Commands.literal("reset").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("players", EntityArgument.players()).executes(c -> {
+                            var players = EntityArgument.getPlayers(c, "players");
+                            for (ServerPlayer p : players) Wallet.get(p.server).reset(p.getUUID());
+                            c.getSource().sendSuccess(() -> Component.literal("Баланс сброшен на "
+                                    + Catalog.settings().startBalance + ", игроков: " + players.size()), true);
+                            return players.size();
+                        })))
                 .then(Commands.literal("give").requires(s -> s.hasPermission(2))
                         .then(Commands.argument("player", EntityArgument.player())
                                 .then(Commands.argument("amount", IntegerArgumentType.integer()).executes(c -> {

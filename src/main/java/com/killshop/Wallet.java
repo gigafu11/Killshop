@@ -25,6 +25,11 @@ public class Wallet extends SavedData {
         setDirty();
     }
 
+    public void reset(UUID id) {
+        money.remove(id);
+        setDirty();
+    }
+
     private static Wallet load(CompoundTag tag) {
         Wallet w = new Wallet();
         for (String key : tag.getAllKeys()) w.money.put(UUID.fromString(key), tag.getLong(key));

@@ -61,7 +61,7 @@ public final class Catalog {
     }
 
     public static void reload() {
-        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v6.json");
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v8.json");
         try {
             if (!Files.exists(path)) {
                 Files.createDirectories(path.getParent());

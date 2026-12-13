@@ -8,6 +8,34 @@
  },
  "items": [
   {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_shell",
+   "count": 8,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_shell_wp",
+   "count": 8,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:potion_mortar_shell",
+   "nbt": "{Potion:\"minecraft:poison\"}",
+   "count": 8,
+   "price": 200,
+   "enabled": true
+  },
+  {
    "category": "weapon",
    "faction": "rubezh",
    "type": "gun",
@@ -1992,24 +2020,6 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_anti_ground_missile",
-   "count": 4,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "ammo",
-   "faction": "all",
-   "type": "item",
-   "id": "superbwarfare:mortar_shell",
-   "count": 4,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "ammo",
-   "faction": "all",
-   "type": "item",
-   "id": "superbwarfare:mortar_shell_wp",
    "count": 4,
    "price": 300,
    "enabled": true

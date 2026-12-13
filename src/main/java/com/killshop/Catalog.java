@@ -7,6 +7,7 @@ import net.minecraft.nbt.TagParser;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.ItemStack;
+import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.fml.loading.FMLPaths;
 import net.minecraftforge.registries.ForgeRegistries;
 
@@ -28,7 +29,7 @@ public final class Catalog {
 
     /** Одна строка config/killshop/catalog.json */
     public static class Entry {
-        public String category;            // weapon, ammo, armor, vehicle, food, gear
+        public String category;            // weapon, ammo, armor, vehicle, food, gear, blocks
         public String faction = "all";     // rubezh, egida, all
         public String type = "item";       // item, gun (TaCZ), vehicle (Superb Warfare)
         public String id;                  // можно "мод1:предмет|мод2:предмет"
@@ -54,7 +55,7 @@ public final class Catalog {
     }
 
     public static void reload() {
-        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog.json");
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v2.json");
         try {
             if (!Files.exists(path)) {
                 Files.createDirectories(path.getParent());
@@ -66,7 +67,7 @@ public final class Catalog {
                 file = new Gson().fromJson(r, File.class);
             }
         } catch (Exception e) {
-            System.err.println("[killshop] Ошибка в catalog.json: " + e);
+            System.err.println("[killshop] Ошибка в catalog_v2.json: " + e);
             if (file == null) file = new File();
         }
     }
@@ -85,6 +86,7 @@ public final class Catalog {
             try {
                 ItemStack stack = build(e);
                 if (stack.isEmpty()) continue;
+                charge(stack);
                 String ammoKey = "";
                 if ("gun".equals(e.type)) {
                     ResourceLocation ammoId = TaczCompat.ammoId(new ResourceLocation(e.id));
@@ -127,6 +129,15 @@ public final class Catalog {
             }
         }
         return ItemStack.EMPTY;
+    }
+
+    /** Аккумуляторы и всё, что хранит энергию, продаются заряженными. */
+    private static void charge(ItemStack stack) {
+        stack.getCapability(ForgeCapabilities.ENERGY).ifPresent(energy -> {
+            for (int i = 0; i < 100_000 && energy.getEnergyStored() < energy.getMaxEnergyStored(); i++) {
+                if (energy.receiveEnergy(energy.getMaxEnergyStored() - energy.getEnergyStored(), false) <= 0) break;
+            }
+        });
     }
 
     static ItemStack item(String id) {

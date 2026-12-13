@@ -12,8 +12,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ShopScreen extends Screen {
-    private static final String[] IDS = {"weapon", "ammo", "armor", "vehicle", "food", "gear"};
-    private static final String[] NAMES = {"Оружие", "Боеприпасы", "Броня", "Техника", "Еда", "Снаряжение"};
+    private static final String[] IDS = {"weapon", "ammo", "armor", "vehicle", "food", "gear", "blocks"};
+    private static final String[] NAMES = {"Оружие", "Боеприпасы", "Броня", "Техника", "Еда", "Снаряж.", "Блоки"};
     private static final int ROW = 24;
 
     private static Network.State state;

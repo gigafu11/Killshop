@@ -1185,6 +1185,3847 @@
    "count": 1,
    "price": 200,
    "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:thunderbird",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:thunderbird_short",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:glock_54",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:glock_bulpup",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:af2011",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:deagle_12g",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:deagle_50bmg",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:c96",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ro635",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:colt_mars",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:hk_mp5sd",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:vector9",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar57",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:luty",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:nailgun",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:udp9",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:sten",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aug_a3_para",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m16a2",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:potassium_power",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:qbz_97",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk18_burst",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk18_auto",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:arp",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aug_a2",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aug_a3",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aug_a5",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:brn10",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:hk_g33",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:honey_badger",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak22",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:aks74ub",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak109",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak108",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak107",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak19",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar10b",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:xm177",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aa50beowulf",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:sr15",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:cursed15",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:sks_wooden",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:sks_golden",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:adar2",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk11",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk47",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:scar_pdw",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:scar_15p",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar762",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:z80",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:z15",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:z15_a",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:beowulf_tcr",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak_delta",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak_alpha",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar10",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:ak63e",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar18",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mojave223",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:m1_garand",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m1_garand_tac",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:kar98",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:m231",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:rpk_74",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:quatro15",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:aug_hbar",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:dp28",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:db_short_tactical",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:db_50",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:db_short_d",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:db_long_d",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:genesis12",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:genesis12_dragons_breath",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:genesis12_fl",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:gm6_lynx",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mini_fix",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:scar_ssr",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:excaliber",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "gun",
+   "id": "maxstuff:dragonuv_svds",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ar338",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:bfg50",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mk18_mjolnir",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:mrad",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "gun",
+   "id": "maxstuff:ai_aws",
+   "count": 1,
+   "price": 4000,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "gun",
+   "id": "maxstuff:can_cannon",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:ak_47",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:ak_12",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:a_762",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:qbz_95",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:qbz_191",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:hanyang_88",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:bocek",
+   "count": 1,
+   "price": 1400,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_4",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:hk_416",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_1911",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:mp_5",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:vector",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_870",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_1897",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:aa_12",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_60",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_2_hb",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:minigun",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:awm",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:m_98b",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:ntw_20",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:marlin",
+   "count": 1,
+   "price": 1800,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:taser",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:homemade_shotgun",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:hunting_rifle",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:k_98",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:sentinel",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:devotion",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:secondary_cataclysm",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:insidious",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:ql_1031",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:trachelium",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:nail_gun",
+   "count": 1,
+   "price": 1500,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:knife_6kh2",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:fire_axe",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:t_baton",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:electric_baton",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:steel_pipe",
+   "count": 1,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:crowbar",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:hammer",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:steel_hammer",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:cemented_carbide_hammer",
+   "count": 1,
+   "price": 100,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:cell",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:battery",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_battery_pack",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_deployer",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_bipod",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:target_deployer",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:tow_deployer",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:artillery_indicator",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:firing_parameters",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:iff",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:lunge_mine",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:blu_43_mine",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:edd",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:ptkm_1r",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vehicle_damage_analyzer",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vehicle_reset_kit",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:drone",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vertical_grip",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:triangle_grip",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_acog",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_eotech_551",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_okp_7",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_pso_1",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_hamr",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:scope_sniper",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:ar_silencer",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:ru_silencer",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:handgun_silencer",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:silencer_50_cal",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:magazine_extend",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:peq_15",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:lower_rail_bipod",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:range_finder",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:ru_helmet_6b47",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "superbwarfare:ru_chest_6b43",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:us_helmet_pasgt",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "superbwarfare:us_chest_iotv",
+   "count": 1,
+   "price": 600,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:ge_helmet_m_35",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:armor_plate",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_shell_gs",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_shell_aa",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_shell_ap",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_shell_he",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_shell_aa",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_shell_cm",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_shell_gs",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_shell_wp",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_rocket_ap",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_rocket_he",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_rocket_cm",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_anti_air_missile",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_anti_ground_missile",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_shell",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:mortar_shell_wp",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:javelin_missile",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_aerial_bomb",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:medium_aerial_bomb",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:large_aerial_bomb",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:swarm_drone",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:smoke_gun_grenade",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:flying_flare_ammo",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vehicle_smoke_ammo",
+   "count": 4,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "ammo",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:taser_electrode",
+   "count": 8,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:sandbag",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:barbed_wire",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:dragon_teeth",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:jump_pad",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:charging_station",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:fumo_25",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vehicle_deployer",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:aircraft_catapult",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:small_container",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:reforging_table",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:vehicle_assembling_table",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:biogas_generator",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:steel_block",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:lead_block",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:tungsten_block",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "superbwarfare:cemented_carbide_block",
+   "count": 4,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:duct_pipe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_pickaxe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_axe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:baseball_bat",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:barbed_baseball_bat",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:metal_baseball_bat",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:saw_baseball_bat",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:electric_baseball_bat",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:plank",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:nailed_plank",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:crowbar",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:hammer",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:pipe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:pipe_wrench",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:golf_stick",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_knife",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_knife",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:cleaver",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:combat_knife",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:katana",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:ashen_machete",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:iron_machete",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:fire_axe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:sawblade_axe",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:stop_sign",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_spear",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_knife_spear",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_knife_spear",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:saw_spear",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:broken_glass_spear",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:cardboard_shield",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:trash_lid_shield",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:manhole_shield",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:stop_sign_shield",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:chainsaw",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:molotov",
+   "count": 2,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:frag_grenade",
+   "count": 2,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:incendiary_grenade",
+   "count": 2,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "weapon",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:smoke_grenade",
+   "count": 2,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:gas_mask",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_chestplate",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_leggings",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_boots",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:br12_tactical_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:br12_tactical_vest",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:br12_combat_pants",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:br12_visor_helmet",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:bulletproof_vest",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:bulletproof_vest_police",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:bulletproof_vest_swat",
+   "count": 1,
+   "price": 500,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:backpack_small_black",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:backpack_small_green",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:backpack_small_pink",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:backpack_small_blue",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:hiking_backpack_black",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:hiking_backpack_red",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:hiking_backpack_blue",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:hiking_backpack_light_brown",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:leather_backpack",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:matchbox",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:duct_tape",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:gasoline_can",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:empty_gasoline_can",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:bandage",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:bandage_sterilized",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:medkit",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:first_aid_spray",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:morphine",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:adrenaline",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:painkiller",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:stamina_boost",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:repair_kit_i",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:repair_kit_ii",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:repair_kit_iii",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:lockpick",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:signal_flare",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:remote_detonator",
+   "count": 2,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:canned_sardines",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:canned_tuna",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:chocolate_bar",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:pizza",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:mre",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:burger_beef",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:water_bottle",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:coffee",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:cola",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:energy_drink",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "food",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:dirty_water_bottle",
+   "count": 4,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:military_bed",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:military_radio",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:sulfur_ore",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:raw_sulfur_block",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:cash_register_machine",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:trash_container",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_bench",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:scrap_recycler",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:fridge",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:trash_can",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:market_shelf",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:locker",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:supply_crate",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:military_crate",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:medicinal_crate",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:civil_crate",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:barbed_wire",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:barricade",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:smart_tv",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:stop_sign_block",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:oil_barrel",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_shelves",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_drawer",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_drawer",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wall_wooden_drawer",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_sink",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_cover",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:microwave",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:tire_block",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:traffic_cone",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:trash_props",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:stove",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:concrete_barrier",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:urban_fence",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:urban_fence_short",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:urban_fence_door",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_seat",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_table",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:ammo_box",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:cabinet",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:attach_case",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:food_crate",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:danger_sign",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:office_chair",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:pc",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:tv",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:construction_barrier",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:plastic_chair_white",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:plastic_table_white",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:plastic_chair_red",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:plastic_table_red",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:folding_chair",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:sleeping_bag",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:ceiling_light",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wood_plank_pile",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wooden_scaffolding",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:freezer",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:refrigerator",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:kitchen_shelf",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:planks_pallet",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:radio",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:supply_drop",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:ashen_steel_block",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:umbrella_sign",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:seat_block",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:vending_machine",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:highway_guardrail",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:garbage_props",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:c4",
+   "count": 4,
+   "price": 800,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:land_mine",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:metal_rack",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:generator",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wardrobe",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "survivorsarsenal:wall_metal_rack",
+   "count": 4,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:oak_planks",
+   "count": 64,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:spruce_planks",
+   "count": 64,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:oak_log",
+   "count": 32,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:stone",
+   "count": 64,
+   "price": 50,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:stone_bricks",
+   "count": 64,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:bricks",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:deepslate_bricks",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:sandstone",
+   "count": 64,
+   "price": 50,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:smooth_stone",
+   "count": 64,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:black_concrete",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:gray_concrete",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:green_concrete",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:white_concrete",
+   "count": 64,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:obsidian",
+   "count": 16,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:glass",
+   "count": 32,
+   "price": 50,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:iron_bars",
+   "count": 32,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:iron_door",
+   "count": 2,
+   "price": 80,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:oak_door",
+   "count": 4,
+   "price": 20,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:ladder",
+   "count": 32,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:scaffolding",
+   "count": 32,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:sand",
+   "count": 64,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:dirt",
+   "count": 64,
+   "price": 20,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:torch",
+   "count": 32,
+   "price": 20,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:lantern",
+   "count": 16,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:chest",
+   "count": 4,
+   "price": 40,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:crafting_table",
+   "count": 1,
+   "price": 20,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:furnace",
+   "count": 2,
+   "price": 30,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:tnt",
+   "count": 8,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:cobweb",
+   "count": 8,
+   "price": 150,
+   "enabled": true
+  },
+  {
+   "category": "blocks",
+   "faction": "all",
+   "type": "item",
+   "id": "minecraft:red_bed",
+   "count": 1,
+   "price": 60,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:tac_laser\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:a3_grip\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:hera_cqr_stock\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:underbarrel_flashlight\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:underbarrel_chainsaw\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:supressed_brake\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:canted_irons\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:vuduu\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:scope_acog_canted\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:scw_stock\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:stock_ak_ar\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:retro_2x_ak\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:sight_okp7_ak\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:scope_pso1_ak\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:loudener\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:hera_cqr_stock_tan\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:peq15\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:glaser\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:speed_mag\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:dmr_extended_mag_1\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:dmr_extended_mag_2\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:dmr_extended_mag_3\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:rail_covers\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:sight_rmr_dot_raised\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "gear",
+   "faction": "all",
+   "type": "item",
+   "id": "tacz:attachment",
+   "nbt": "{AttachmentId:\"maxstuff:sight_sro_dot_raised\"}",
+   "count": 1,
+   "price": 250,
+   "enabled": true
   }
  ]
 }

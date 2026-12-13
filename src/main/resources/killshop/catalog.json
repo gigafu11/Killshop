@@ -506,135 +506,9 @@
    "category": "armor",
    "faction": "rubezh",
    "type": "item",
-   "id": "miklos_military_armor_r:helmet_6b_47emr_helmet|mm_armor:helmet_6b_47emr_helmet",
-   "count": 1,
-   "price": 500,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:emruniform_chestplate|mm_armor:emruniform_chestplate",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:vest_6b_23_chestplate|mm_armor:vest_6b_23_chestplate",
-   "count": 1,
-   "price": 900,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:emruniform_leggings|mm_armor:emruniform_leggings",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:blackboots_boots|mm_armor:blackboots_boots",
-   "count": 1,
-   "price": 200,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
    "id": "survivorsarsenal:military_backpack_green",
    "count": 1,
    "price": 400,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:helmetlshzemr_helmet|mm_armor:helmetlshzemr_helmet",
-   "count": 1,
-   "price": 500,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:gorkauniform_chestplate|mm_armor:gorkauniform_chestplate",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:vest_6b_45upgraded_chestplate|mm_armor:vest_6b_45upgraded_chestplate",
-   "count": 1,
-   "price": 900,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "rubezh",
-   "type": "item",
-   "id": "miklos_military_armor_r:gorkauniform_leggings|mm_armor:gorkauniform_leggings",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:helmetmichmulticam_helmet|mm_armor:helmetmichmulticam_helmet",
-   "count": 1,
-   "price": 500,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:acuuniform_chestplate|mm_armor:acuuniform_chestplate",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:multicamplatecarrier_chestplate|mm_armor:multicamplatecarrier_chestplate",
-   "count": 1,
-   "price": 900,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:acuuniform_leggings|mm_armor:acuuniform_leggings",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:blackboots_boots|mm_armor:blackboots_boots",
-   "count": 1,
-   "price": 200,
    "enabled": true
   },
   {
@@ -644,42 +518,6 @@
    "id": "survivorsarsenal:military_backpack_desert",
    "count": 1,
    "price": 400,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:helmetfastblacknvg_helmet|mm_armor:helmetfastblacknvg_helmet",
-   "count": 1,
-   "price": 500,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:csouuniform_chestplate|mm_armor:csouuniform_chestplate",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:iotvvestmulticamupgraded_chestplate|mm_armor:iotvvestmulticamupgraded_chestplate",
-   "count": 1,
-   "price": 900,
-   "enabled": true
-  },
-  {
-   "category": "armor",
-   "faction": "egida",
-   "type": "item",
-   "id": "miklos_military_armor_r:csouuniform_leggings|mm_armor:csouuniform_leggings",
-   "count": 1,
-   "price": 300,
    "enabled": true
   },
   {
@@ -4376,6 +4214,6387 @@
    "nbt": "{AttachmentId:\"maxstuff:sight_sro_dot_raised\"}",
    "count": 1,
    "price": 250,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:acuhat_helmet|miklos_military_armor_r:acuhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:acuuniform_helmet|miklos_military_armor_r:acuuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavablack_helmet|miklos_military_armor_r:balaclavablack_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavablackheadphones_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavagreen_helmet|miklos_military_armor_r:balaclavagreen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavagreenheadphones_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavagrime_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavagrimeheadphones_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavawhiteheadphones_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:balaclavawinter_helmet|miklos_military_armor_r:balaclavawinter_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:berezkasumrakhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:blacksovietberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:blackwintercap_helmet|miklos_military_armor_r:blackwintercap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:bwmoleskinuniform_helmet|miklos_military_armor_r:bwmoleskinuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csoucap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniform_helmet|miklos_military_armor_r:csouuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniformsniper_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:cvchelmet_helmet|miklos_military_armor_r:cvchelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desert_wz_93hat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertcamohat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:desertemrhat_helmet|miklos_military_armor_r:desertemrhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertmarpathat_helmet|miklos_military_armor_r:desertmarpathat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertmarpatuniform_helmet|miklos_military_armor_r:desertmarpatuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertvz_95hat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertvz_95uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertwz_93uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:dubokuniform_helmet|miklos_military_armor_r:dubokuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrhat_helmet|miklos_military_armor_r:emrhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniform_helmet|miklos_military_armor_r:emruniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrvdvjumpinghelmet_helmet|miklos_military_armor_r:emrvdvjumpinghelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:erdlhat_helmet|miklos_military_armor_r:erdlhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:erdluniform_helmet|miklos_military_armor_r:erdluniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:flecktarnhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:flecktarnuniform_helmet|miklos_military_armor_r:flecktarnuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florahat_helmet|miklos_military_armor_r:florahat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florauniform_helmet|miklos_military_armor_r:florauniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:goldenberezkauniform_helmet|miklos_military_armor_r:goldenberezkauniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:gp_5blackgasmask_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:gp_5blackgasmaskblackberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:gp_5blackhazmat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:gp_5gasmask_helmet|miklos_military_armor_r:gp_5gasmask_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:gp_5hazmat_helmet|miklos_military_armor_r:gp_5hazmat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:greenwintercap_helmet|miklos_military_armor_r:greenwintercap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:headphones_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47_helmet|miklos_military_armor_r:helmet_6b_47_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47desertemr_helmet|miklos_military_armor_r:helmet_6b_47desertemr_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47desertemrgoggles_helmet|miklos_military_armor_r:helmet_6b_47desertemrgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47desertemrgogglescovered_helmet|miklos_military_armor_r:helmet_6b_47desertemrgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47desertemrgogglesoneyes_helmet|miklos_military_armor_r:helmet_6b_47desertemrgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emr_helmet|miklos_military_armor_r:helmet_6b_47emr_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrbalaclava_helmet|miklos_military_armor_r:helmet_6b_47emrbalaclava_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrgoggles_helmet|miklos_military_armor_r:helmet_6b_47emrgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrgogglescovered_helmet|miklos_military_armor_r:helmet_6b_47emrgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrgogglesoneyes_helmet|miklos_military_armor_r:helmet_6b_47emrgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrmc_helmet|miklos_military_armor_r:helmet_6b_47emrmc_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrmcgoggles_helmet|miklos_military_armor_r:helmet_6b_47emrmcgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrmcgogglescovered_helmet|miklos_military_armor_r:helmet_6b_47emrmcgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrmcgogglesoneyes_helmet|miklos_military_armor_r:helmet_6b_47emrmcgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrnvg_helmet|miklos_military_armor_r:helmet_6b_47emrnvg_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrnvgopen_helmet|miklos_military_armor_r:helmet_6b_47emrnvgopen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrredtape_helmet|miklos_military_armor_r:helmet_6b_47emrredtape_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrribbon_helmet|miklos_military_armor_r:helmet_6b_47emrribbon_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47emrwhitetape_helmet|miklos_military_armor_r:helmet_6b_47emrwhitetape_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47winter_helmet|miklos_military_armor_r:helmet_6b_47winter_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47wintergoggles_helmet|miklos_military_armor_r:helmet_6b_47wintergoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47wintergogglescovered_helmet|miklos_military_armor_r:helmet_6b_47wintergogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_47wintergogglesoneyes_helmet|miklos_military_armor_r:helmet_6b_47wintergogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_48_helmet|miklos_military_armor_r:helmet_6b_48_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_7_helmet|miklos_military_armor_r:helmet_6b_7_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_7emr_helmet|miklos_military_armor_r:helmet_6b_7emr_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmet_6b_7mc_helmet|miklos_military_armor_r:helmet_6b_7mc_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetblackpasgt_helmet|miklos_military_armor_r:helmetblackpasgt_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastblack_helmet|miklos_military_armor_r:helmetfastblack_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastblackmulticam_helmet|miklos_military_armor_r:helmetfastblackmulticam_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastblackmulticamfsb_helmet|miklos_military_armor_r:helmetfastblackmulticamfsb_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastblacknvg_helmet|miklos_military_armor_r:helmetfastblacknvg_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastblacknvgopen_helmet|miklos_military_armor_r:helmetfastblacknvgopen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastdesertmulticam_helmet|miklos_military_armor_r:helmetfastdesertmulticam_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastdesertmultitarn_helmet|miklos_military_armor_r:helmetfastdesertmultitarn_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastdesertnvg_helmet|miklos_military_armor_r:helmetfastdesertnvg_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastdesertnvgopen_helmet|miklos_military_armor_r:helmetfastdesertnvgopen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastgreen_helmet|miklos_military_armor_r:helmetfastgreen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastgreenmulticam_helmet|miklos_military_armor_r:helmetfastgreenmulticam_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastgreennvg_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfastgreennvgopen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetfasttan_helmet|miklos_military_armor_r:helmetfasttan_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63gray_helmet|miklos_military_armor_r:helmetk_63gray_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63grayvisor_helmet|miklos_military_armor_r:helmetk_63grayvisor_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63grayvisoropen_helmet|miklos_military_armor_r:helmetk_63grayvisoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63green_helmet|miklos_military_armor_r:helmetk_63green_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63visor_helmet|miklos_military_armor_r:helmetk_63visor_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetk_63visoropen_helmet|miklos_military_armor_r:helmetk_63visoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1m_helmet|miklos_military_armor_r:helmetkaska_1m_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mdubok_helmet|miklos_military_armor_r:helmetkaska_1mdubok_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mdubokgoggles_helmet|miklos_military_armor_r:helmetkaska_1mdubokgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mdubokgogglesoneyes_helmet|miklos_military_armor_r:helmetkaska_1mdubokgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14_helmet|miklos_military_armor_r:helmetkaska_1mmm_14_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14bluetape_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14goggles_helmet|miklos_military_armor_r:helmetkaska_1mmm_14goggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14gogglesoneyes_helmet|miklos_military_armor_r:helmetkaska_1mmm_14gogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14greentape_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetkaska_1mmm_14yellowtape_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmetkaska_1mun_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetlshz_1emrnvg_helmet|miklos_military_armor_r:helmetlshz_1emrnvg_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetlshz_1emrnvgopen_helmet|miklos_military_armor_r:helmetlshz_1emrnvgopen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetlshz_helmet|miklos_military_armor_r:helmetlshz_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetlshzemr_helmet|miklos_military_armor_r:helmetlshzemr_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetlshzemrvdv_helmet|miklos_military_armor_r:helmetlshzemrvdv_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetm_92_helmet|miklos_military_armor_r:helmetm_92_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetm_92flecktarn_helmet|miklos_military_armor_r:helmetm_92flecktarn_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetm_92tropentarn_helmet|miklos_military_armor_r:helmetm_92tropentarn_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "miklos_military_armor_r:helmetm_92un_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmich_acu_helmet|miklos_military_armor_r:helmetmich_acu_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmich_helmet|miklos_military_armor_r:helmetmich_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichacugoggles_helmet|miklos_military_armor_r:helmetmichacugoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichacugogglescovered_helmet|miklos_military_armor_r:helmetmichacugogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichacugogglesoneyes_helmet|miklos_military_armor_r:helmetmichacugogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichblack_helmet|miklos_military_armor_r:helmetmichblack_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichdesert_helmet|miklos_military_armor_r:helmetmichdesert_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichdesertmarpat_helmet|miklos_military_armor_r:helmetmichdesertmarpat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichdesertmarpatgoggles_helmet|miklos_military_armor_r:helmetmichdesertmarpatgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichdesertmarpatgogglescovered_helmet|miklos_military_armor_r:helmetmichdesertmarpatgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichdesertmarpatgogglesoneyes_helmet|miklos_military_armor_r:helmetmichdesertmarpatgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmarpat_helmet|miklos_military_armor_r:helmetmichmarpat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmarpatgoggles_helmet|miklos_military_armor_r:helmetmichmarpatgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmarpatgogglescovered_helmet|miklos_military_armor_r:helmetmichmarpatgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmarpatgogglesoneyes_helmet|miklos_military_armor_r:helmetmichmarpatgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmulticam_helmet|miklos_military_armor_r:helmetmichmulticam_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmulticamgoggles_helmet|miklos_military_armor_r:helmetmichmulticamgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmulticamgogglescovered_helmet|miklos_military_armor_r:helmetmichmulticamgogglescovered_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichmulticamgogglesoneyes_helmet|miklos_military_armor_r:helmetmichmulticamgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetmichun_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetpasgt_helmet|miklos_military_armor_r:helmetpasgt_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetpasgtpress_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmetpasgtun_helmet|miklos_military_armor_r:helmetpasgtun_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetrbh_303_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetrbh_303desertvz_95_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetrbh_303vz_95_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmetssh_68green_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmettord_helmet|miklos_military_armor_r:helmettord_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:helmettordmm_14_helmet|miklos_military_armor_r:helmettordmm_14_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:helmettordmulticam_helmet|miklos_military_armor_r:helmettordmulticam_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetwz_93_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetwz_93coverwz_93_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:helmetwz_93desertwz_93_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:hgu_55p_helmet|miklos_military_armor_r:hgu_55p_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:klmkuniform_helmet|miklos_military_armor_r:klmkuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_1helmet_helmet|miklos_military_armor_r:m_1helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_1helmeterdl_helmet|miklos_military_armor_r:m_1helmeterdl_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_1helmetmedic_helmet|miklos_military_armor_r:m_1helmetmedic_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_1helmetun_helmet|miklos_military_armor_r:m_1helmetun_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:m_40gasmask_helmet|miklos_military_armor_r:m_40gasmask_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:m_40gasmaskhazmat_helmet|miklos_military_armor_r:m_40gasmaskhazmat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:m_56helmet_helmet|miklos_military_armor_r:m_56helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69commandercap_helmet|miklos_military_armor_r:m_69commandercap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69pilotkacap_helmet|miklos_military_armor_r:m_69pilotkacap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlandhat_helmet|miklos_military_armor_r:m_81woodlandhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlanduniform_helmet|miklos_military_armor_r:m_81woodlanduniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankahat_helmet|miklos_military_armor_r:m_88afghankahat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankauniform_helmet|miklos_military_armor_r:m_88afghankauniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpathat_helmet|miklos_military_armor_r:marpathat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpatuniform_helmet|miklos_military_armor_r:marpatuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:maska_1shhelmet_helmet|miklos_military_armor_r:maska_1shhelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:maska_1shhelmetstripesvisoropen_helmet|miklos_military_armor_r:maska_1shhelmetstripesvisoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:maska_1shhelmetvisor_helmet|miklos_military_armor_r:maska_1shhelmetvisor_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:maska_1shhelmetvisoropen_helmet|miklos_military_armor_r:maska_1shhelmetvisoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:maska_1shhelmetvisorstripes_helmet|miklos_military_armor_r:maska_1shhelmetvisorstripes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14hat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniform_helmet|miklos_military_armor_r:mm_14uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamhat_helmet|miklos_military_armor_r:multicamhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamuniform_helmet|miklos_military_armor_r:multicamuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:multitarnhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:multitarnuniform_helmet|miklos_military_armor_r:multitarnuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:nonla_helmet|miklos_military_armor_r:nonla_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:og_107uniform_helmet|miklos_military_armor_r:og_107uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:partizanhat_helmet|miklos_military_armor_r:partizanhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:pasgthelmetdcu_helmet|miklos_military_armor_r:pasgthelmetdcu_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:pasgthelmetdesertcamo_helmet|miklos_military_armor_r:pasgthelmetdesertcamo_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:pasgthelmetm_81woodland_helmet|miklos_military_armor_r:pasgthelmetm_81woodland_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:pmk_2gasmask_helmet|miklos_military_armor_r:pmk_2gasmask_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:pmk_2hazmat_helmet|miklos_military_armor_r:pmk_2hazmat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:pmk_4gasmask_helmet|miklos_military_armor_r:pmk_4gasmask_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:pmk_4hazmat_helmet|miklos_military_armor_r:pmk_4hazmat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:redpolishberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianhazmatuniform_helmet|miklos_military_armor_r:russianhazmatuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianushankagreen_helmet|miklos_military_armor_r:russianushankagreen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianushankagreenclosed_helmet|miklos_military_armor_r:russianushankagreenclosed_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianushankawinter_helmet|miklos_military_armor_r:russianushankawinter_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianushankawinterclosed_helmet|miklos_military_armor_r:russianushankawinterclosed_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviethazmatuniform_helmet|miklos_military_armor_r:soviethazmatuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietredberet_helmet|miklos_military_armor_r:sovietredberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietushanka_helmet|miklos_military_armor_r:sovietushanka_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietushankaclosed_helmet|miklos_military_armor_r:sovietushankaclosed_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietvdvberet_helmet|miklos_military_armor_r:sovietvdvberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmet_helmet|miklos_military_armor_r:ssh_68helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetdubok_helmet|miklos_military_armor_r:ssh_68helmetdubok_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetflora_helmet|miklos_military_armor_r:ssh_68helmetflora_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetgoldenberezka_helmet|miklos_military_armor_r:ssh_68helmetgoldenberezka_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetgreenbrowncamo_helmet|miklos_military_armor_r:ssh_68helmetgreenbrowncamo_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetklmk_helmet|miklos_military_armor_r:ssh_68helmetklmk_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetmc_helmet|miklos_military_armor_r:ssh_68helmetmc_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmettan_helmet|miklos_military_armor_r:ssh_68helmettan_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ssh_68helmetvsr_93_helmet|miklos_military_armor_r:ssh_68helmetvsr_93_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:strichtarnuniform_helmet|miklos_military_armor_r:strichtarnuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tancvchelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:tanvdvjumpinghelmet_helmet|miklos_military_armor_r:tanvdvjumpinghelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tropentarnhat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tropentarnuniform_helmet|miklos_military_armor_r:tropentarnuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tsh_4helmet_helmet|miklos_military_armor_r:tsh_4helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ttskouniform_helmet|miklos_military_armor_r:ttskouniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:uconcap_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "miklos_military_armor_r:uconuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:unberet_helmet|miklos_military_armor_r:unberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usahazmatuniform_helmet|miklos_military_armor_r:usahazmatuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vdvberet_helmet|miklos_military_armor_r:vdvberet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93uniform_helmet|miklos_military_armor_r:vsr_93uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_2017helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_2017helmetvz_95_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_53helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60mlokuniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_85uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_95hat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_95uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_50helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_68uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93hat_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93uniform_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1blackhelmet_helmet|miklos_military_armor_r:zsh_1blackhelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1blackhelmetgoggles_helmet|miklos_military_armor_r:zsh_1blackhelmetgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1blackhelmetgogglesoneyes_helmet|miklos_military_armor_r:zsh_1blackhelmetgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmet_helmet|miklos_military_armor_r:zsh_1helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetblackvisor_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetblackvisoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetgoggles_helmet|miklos_military_armor_r:zsh_1helmetgoggles_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetgogglesoneyes_helmet|miklos_military_armor_r:zsh_1helmetgogglesoneyes_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetvisor_helmet|miklos_military_armor_r:zsh_1helmetvisor_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_1helmetvisoropen_helmet|miklos_military_armor_r:zsh_1helmetvisoropen_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_3helmet_helmet|miklos_military_armor_r:zsh_3helmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:zsh_7ahelmet_helmet|miklos_military_armor_r:zsh_7ahelmet_helmet",
+   "count": 1,
+   "price": 400,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:acuuniform_chestplate|miklos_military_armor_r:acuuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:adidaschestplate_6b_13_chestplate|miklos_military_armor_r:adidaschestplate_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:adidasuniform_chestplate|miklos_military_armor_r:adidasuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:berezkasumrakuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:bwmoleskinbeltchestplate_chestplate|miklos_military_armor_r:bwmoleskinbeltchestplate_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:bwmoleskinchestplatemedicbelt_chestplate|miklos_military_armor_r:bwmoleskinchestplatemedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:bwmoleskinuniform_chestplate|miklos_military_armor_r:bwmoleskinuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuiba_chestplate|miklos_military_armor_r:chestplateacuiba_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuibaupgraded_chestplate|miklos_military_armor_r:chestplateacuibaupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuiotv_chestplate|miklos_military_armor_r:chestplateacuiotv_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuiotvupgraded_chestplate|miklos_military_armor_r:chestplateacuiotvupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuplatecarrier_chestplate|miklos_military_armor_r:chestplateacuplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplateacuplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplateacuplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrak_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrak_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrak_6b_4greenrecipe_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrak_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrak_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrakblackdefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateberezkasumrakgreendefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertemr_6b_45_chestplate|miklos_military_armor_r:chestplatedesertemr_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertemr_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertemr_6b_45upgraded_chestplate|miklos_military_armor_r:chestplatedesertemr_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertemr_6sh_117vest_chestplate|miklos_military_armor_r:chestplatedesertemr_6sh_117vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertmarpatiotv_chestplate|miklos_military_armor_r:chestplatedesertmarpatiotv_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertmarpatiotvupgraded_chestplate|miklos_military_armor_r:chestplatedesertmarpatiotvupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertmarpatplatecarrier_chestplate|miklos_military_armor_r:chestplatedesertmarpatplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertmarpatplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplatedesertmarpatplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertvz_95unvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatedesertwz_93unvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_2_chestplate|miklos_military_armor_r:chestplatedubok_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_3_chestplate|miklos_military_armor_r:chestplatedubok_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_4_chestplate|miklos_military_armor_r:chestplatedubok_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_5_chestplate|miklos_military_armor_r:chestplatedubok_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubok_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubokparachute_chestplate|miklos_military_armor_r:chestplatedubokparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatedubokparachuteopen_chestplate|miklos_military_armor_r:chestplatedubokparachuteopen_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6b_13_chestplate|miklos_military_armor_r:chestplateemr_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6b_46_chestplate|miklos_military_armor_r:chestplateemr_6b_46_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6b_46ribbon_chestplate|miklos_military_armor_r:chestplateemr_6b_46ribbon_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6b_46upgraded_chestplate|miklos_military_armor_r:chestplateemr_6b_46upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6b_46upgradedribbon_chestplate|miklos_military_armor_r:chestplateemr_6b_46upgradedribbon_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemr_6sh_117vest_chestplate|miklos_military_armor_r:chestplateemr_6sh_117vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrmc_6b_45_chestplate|miklos_military_armor_r:chestplateemrmc_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrmc_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrmc_6b_45upgraded_chestplate|miklos_military_armor_r:chestplateemrmc_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrmc_chestplate|miklos_military_armor_r:chestplateemrmc_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrredtape_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrvest_6b_45_chestplate|miklos_military_armor_r:chestplateemrvest_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrvest_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrvest_6b_45ribbonclassicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrvest_6b_45upgraded_chestplate|miklos_military_armor_r:chestplateemrvest_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateemrwhitetape_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplateflecktarnunvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateflora_6b_12_chestplate|miklos_military_armor_r:chestplateflora_6b_12_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateflora_6b_3_chestplate|miklos_military_armor_r:chestplateflora_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateflora_6b_5_chestplate|miklos_military_armor_r:chestplateflora_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateflora_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateflora_6sh_117vest_chestplate|miklos_military_armor_r:chestplateflora_6sh_117vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_2_chestplate|miklos_military_armor_r:chestplategoldenberezka_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_3_chestplate|miklos_military_armor_r:chestplategoldenberezka_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_4_chestplate|miklos_military_armor_r:chestplategoldenberezka_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezka_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezkabelt_chestplate|miklos_military_armor_r:chestplategoldenberezkabelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezkagreenlifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategoldenberezkalifchik_chestplate|miklos_military_armor_r:chestplategoldenberezkalifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategorka_6b_13_chestplate|miklos_military_armor_r:chestplategorka_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategorkadefender_2_chestplate|miklos_military_armor_r:chestplategorkadefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplategorkadefender_2black_chestplate|miklos_military_armor_r:chestplategorkadefender_2black_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_2_chestplate|miklos_military_armor_r:chestplateklmk_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_3_chestplate|miklos_military_armor_r:chestplateklmk_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_4_chestplate|miklos_military_armor_r:chestplateklmk_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmk_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmkbelt_chestplate|miklos_military_armor_r:chestplateklmkbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmkgreenlifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmklifchik_chestplate|miklos_military_armor_r:chestplateklmklifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplateklmkmedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatem_81woodlandibavest_chestplate|miklos_military_armor_r:chestplatem_81woodlandibavest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatem_81woodlandibavestupgraded_chestplate|miklos_military_armor_r:chestplatem_81woodlandibavestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatem_81woodlandunvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatem_88afghanka_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatem_88afghanka_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatem_88afghanka_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemarpatplatecarrier_chestplate|miklos_military_armor_r:chestplatemarpatplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemarpatplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplatemarpatplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14greenplatecarrier_chestplate|miklos_military_armor_r:chestplatemm_14greenplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14greenplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplatemm_14greenplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14bluetape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14bluetape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14greentape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14greentape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14upgraded_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14upgradedbluetape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14upgradedbluetape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14upgradedgreentape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14upgradedgreentape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14upgradedyellowtape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14upgradedyellowtape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14platecarriermm_14yellowtape_chestplate|miklos_military_armor_r:chestplatemm_14platecarriermm_14yellowtape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatemm_14unvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulricamblackplatecarrier_chestplate|miklos_military_armor_r:chestplatemulricamblackplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulricamblackplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplatemulricamblackplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulticam_multicamplatecarrier_chestplate|miklos_military_armor_r:chestplatemulticam_multicamplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulticam_multicamplatecarrierupgraded_chestplate|miklos_military_armor_r:chestplatemulticam_multicamplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulticammulticamplatecarrierfsb_chestplate|miklos_military_armor_r:chestplatemulticammulticamplatecarrierfsb_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:chestplatemulticamunvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatepartizan_6b_3_chestplate|miklos_military_armor_r:chestplatepartizan_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatepartizan_6b_5_chestplate|miklos_military_armor_r:chestplatepartizan_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatepartizan_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatepartyzandefender_2_chestplate|miklos_military_armor_r:chestplatepartyzandefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatepartyzandefender_2black_chestplate|miklos_military_armor_r:chestplatepartyzandefender_2black_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatetropentarnunvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_12_chestplate|miklos_military_armor_r:chestplatettsko_6b_12_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_2_chestplate|miklos_military_armor_r:chestplatettsko_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_3_chestplate|miklos_military_armor_r:chestplatettsko_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_4_chestplate|miklos_military_armor_r:chestplatettsko_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_5_chestplate|miklos_military_armor_r:chestplatettsko_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettsko_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettskogreenlifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettskolifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettskoparachute_chestplate|miklos_military_armor_r:chestplatettskoparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatettskoparachuteopen_chestplate|miklos_military_armor_r:chestplatettskoparachuteopen_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatevsr_936b_12_chestplate|miklos_military_armor_r:chestplatevsr_936b_12_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatevsr_936b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatevsr_93mc_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatevsr_93mc_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatevz_95unvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinter_6b_45_chestplate|miklos_military_armor_r:chestplatewinter_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinter_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinter_6b_45upgraded_chestplate|miklos_military_armor_r:chestplatewinter_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinteremr_6b_13_chestplate|miklos_military_armor_r:chestplatewinteremr_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinteremr_6sh_117vest_chestplate|miklos_military_armor_r:chestplatewinteremr_6sh_117vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:chestplatewinteremrvest_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:chestplatewz_93unvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniform_chestplate|miklos_military_armor_r:csouuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniformsniper_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:cssrbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplateibadcu_vest_chestplate|miklos_military_armor_r:dcuchestplateibadcu_vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplateibadcu_vestupgraded_chestplate|miklos_military_armor_r:dcuchestplateibadcu_vestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplateibam_81woodland_vest_chestplate|miklos_military_armor_r:dcuchestplateibam_81woodland_vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplateibam_81woodland_vestupgraded_chestplate|miklos_military_armor_r:dcuchestplateibam_81woodland_vestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplatepasgtvest_chestplate|miklos_military_armor_r:dcuchestplatepasgtvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuchestplateusgivest_chestplate|miklos_military_armor_r:dcuchestplateusgivest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuuniform_chestplate|miklos_military_armor_r:dcuuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:ddrbelt_chestplate|miklos_military_armor_r:ddrbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desert_wz_93chestplateolvdesertwz_93vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desert_wz_93chestplateolvdesertwz_93vestun_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desert_wz_93chestplateolvdesertwz_93vestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desert_wz_93chestplateolvdesertwz_93vestupgradedun_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertcamochestplateibavest_chestplate|miklos_military_armor_r:desertcamochestplateibavest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertcamochestplateibavestupgraded_chestplate|miklos_military_armor_r:desertcamochestplateibavestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertcamochestplatepasgt_chestplate|miklos_military_armor_r:desertcamochestplatepasgt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertcamochestplatepasgtdesertcamo_chestplate|miklos_military_armor_r:desertcamochestplatepasgtdesertcamo_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertcamochestplateusgivest_chestplate|miklos_military_armor_r:desertcamochestplateusgivest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertcamouniform_chestplate|miklos_military_armor_r:desertcamouniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertmarpatuniform_chestplate|miklos_military_armor_r:desertmarpatuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertvz_95chestplatedesertplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertvz_95chestplatedesertplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertvz_95uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertwz_93chestplatedesertplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertwz_93chestplatedesertplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertwz_93uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertwz_93ununiform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:dubokchestplatebelt_chestplate|miklos_military_armor_r:dubokchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:dubokchestplatekorsarm_3_chestplate|miklos_military_armor_r:dubokchestplatekorsarm_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:dubokuniform_chestplate|miklos_military_armor_r:dubokuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_23_chestplate|miklos_military_armor_r:emrchestplate_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_23ribbon_chestplate|miklos_military_armor_r:emrchestplate_6b_23ribbon_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_23ribbonupgraded_chestplate|miklos_military_armor_r:emrchestplate_6b_23ribbonupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_23upgraded_chestplate|miklos_military_armor_r:emrchestplate_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_45ribbon_chestplate|miklos_military_armor_r:emrchestplate_6b_45ribbon_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplate_6b_45ribbonupgraded_chestplate|miklos_military_armor_r:emrchestplate_6b_45ribbonupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplateparachute_chestplate|miklos_military_armor_r:emrchestplateparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrchestplateparachuteopened_chestplate|miklos_military_armor_r:emrchestplateparachuteopened_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrdesertuniform_chestplate|miklos_military_armor_r:emrdesertuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniform_chestplate|miklos_military_armor_r:emruniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformredtape_6b_23_chestplate|miklos_military_armor_r:emruniformredtape_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformredtape_6b_23upgraded_chestplate|miklos_military_armor_r:emruniformredtape_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformredtape_6b_45_chestplate|miklos_military_armor_r:emruniformredtape_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformredtape_6b_45upgraded_chestplate|miklos_military_armor_r:emruniformredtape_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformredtape_chestplate|miklos_military_armor_r:emruniformredtape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformribbon_chestplate|miklos_military_armor_r:emruniformribbon_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformwhitetape_6b_23_chestplate|miklos_military_armor_r:emruniformwhitetape_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformwhitetape_6b_23upgraded_chestplate|miklos_military_armor_r:emruniformwhitetape_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformwhitetape_6b_45_chestplate|miklos_military_armor_r:emruniformwhitetape_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformwhitetape_6b_45upgraded_chestplate|miklos_military_armor_r:emruniformwhitetape_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformwhitetape_chestplate|miklos_military_armor_r:emruniformwhitetape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:erdlchestplatebelt_chestplate|miklos_military_armor_r:erdlchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:erdluniform_chestplate|miklos_military_armor_r:erdluniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:flecktarnchestplategreenplatecarrier_chestplate|miklos_military_armor_r:flecktarnchestplategreenplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:flecktarnchestplategreenplatecarrierupgraded_chestplate|miklos_military_armor_r:flecktarnchestplategreenplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:flecktarnuniform_chestplate|miklos_military_armor_r:flecktarnuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplate_6b_13_chestplate|miklos_military_armor_r:florachestplate_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplate_6b_23_chestplate|miklos_military_armor_r:florachestplate_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplate_6b_23upgraded_chestplate|miklos_military_armor_r:florachestplate_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplatebelt_2_chestplate|miklos_military_armor_r:florachestplatebelt_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplatemc_6b_13_chestplate|miklos_military_armor_r:florachestplatemc_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplatemc_6b_23_chestplate|miklos_military_armor_r:florachestplatemc_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplatemc_chestplate|miklos_military_armor_r:florachestplatemc_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplateparachute_chestplate|miklos_military_armor_r:florachestplateparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florachestplateparachuteopened_chestplate|miklos_military_armor_r:florachestplateparachuteopened_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:floramcchestplate_6b_23upgraded_chestplate|miklos_military_armor_r:floramcchestplate_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florauniform_chestplate|miklos_military_armor_r:florauniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:frgbelt_chestplate|miklos_military_armor_r:frgbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:goldenberezkachestplate_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:goldenberezkauniform_chestplate|miklos_military_armor_r:goldenberezkauniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:gorkachestplate_6b_23_chestplate|miklos_military_armor_r:gorkachestplate_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:gorkachestplate_6b_23upgraded_chestplate|miklos_military_armor_r:gorkachestplate_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:gorkachestplatebelt_chestplate|miklos_military_armor_r:gorkachestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:gorkauniform_chestplate|miklos_military_armor_r:gorkauniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:greenvestlifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestacu_chestplate|miklos_military_armor_r:ibavestacu_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestacuupgraded_chestplate|miklos_military_armor_r:ibavestacuupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestdcu_chestplate|miklos_military_armor_r:ibavestdcu_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestdcuupgraded_chestplate|miklos_military_armor_r:ibavestdcuupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestm_81woodland_chestplate|miklos_military_armor_r:ibavestm_81woodland_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:ibavestm_81woodlandupgraded_chestplate|miklos_military_armor_r:ibavestm_81woodlandupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestacu_chestplate|miklos_military_armor_r:iotvvestacu_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestacuupgraded_chestplate|miklos_military_armor_r:iotvvestacuupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestmarpat_chestplate|miklos_military_armor_r:iotvvestmarpat_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestmarpatupgraded_chestplate|miklos_military_armor_r:iotvvestmarpatupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestmulticam_chestplate|miklos_military_armor_r:iotvvestmulticam_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:iotvvestmulticamupgraded_chestplate|miklos_military_armor_r:iotvvestmulticamupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:klmkchestplate_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:klmkuniform_chestplate|miklos_military_armor_r:klmkuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:leopardpressvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69chestplatebelt_chestplate|miklos_military_armor_r:m_69chestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69chestplatebeltcommander_chestplate|miklos_military_armor_r:m_69chestplatebeltcommander_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69chestplatemedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69uniform_chestplate|miklos_military_armor_r:m_69uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlandchestplatebelt_chestplate|miklos_military_armor_r:m_81woodlandchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlandchestplatemedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlandchestplatepasgtvest_chestplate|miklos_military_armor_r:m_81woodlandchestplatepasgtvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlandchestplateusgivest_chestplate|miklos_military_armor_r:m_81woodlandchestplateusgivest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlanduniform_chestplate|miklos_military_armor_r:m_81woodlanduniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplate_6b_2_chestplate|miklos_military_armor_r:m_88afghankachestplate_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplate_6b_3_chestplate|miklos_military_armor_r:m_88afghankachestplate_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplate_6b_4_chestplate|miklos_military_armor_r:m_88afghankachestplate_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplate_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplatebelt_chestplate|miklos_military_armor_r:m_88afghankachestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplatelifchik_chestplate|miklos_military_armor_r:m_88afghankachestplatelifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankachestplatemedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankauniform_chestplate|miklos_military_armor_r:m_88afghankauniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpatchestplateoitvvest_chestplate|miklos_military_armor_r:marpatchestplateoitvvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpatchestplateoitvvestupgraded_chestplate|miklos_military_armor_r:marpatchestplateoitvvestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpatuniform_chestplate|miklos_military_armor_r:marpatuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:medicbelt_chestplate|miklos_military_armor_r:medicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14chestplatekorsarm_3_chestplate|miklos_military_armor_r:mm_14chestplatekorsarm_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniform_chestplate|miklos_military_armor_r:mm_14uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniformbluetape_chestplate|miklos_military_armor_r:mm_14uniformbluetape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniformgreentape_chestplate|miklos_military_armor_r:mm_14uniformgreentape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniformyellowtape_chestplate|miklos_military_armor_r:mm_14uniformyellowtape_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplate_iotvvestmulticam_chestplate|miklos_military_armor_r:multicamchestplate_iotvvestmulticam_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplate_iotvvestmulticamupgraded_chestplate|miklos_military_armor_r:multicamchestplate_iotvvestmulticamupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplatedesertplatecarrier_chestplate|miklos_military_armor_r:multicamchestplatedesertplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplatedesertplatecarrierupgraded_chestplate|miklos_military_armor_r:multicamchestplatedesertplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplateplatecarrier_chestplate|miklos_military_armor_r:multicamchestplateplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamchestplateplatecarrierupgraded_chestplate|miklos_military_armor_r:multicamchestplateplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamplatecarrier_chestplate|miklos_military_armor_r:multicamplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamplatecarrierupgraded_chestplate|miklos_military_armor_r:multicamplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamuniform_chestplate|miklos_military_armor_r:multicamuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multitarnchestplatedesertplatecarrier_chestplate|miklos_military_armor_r:multitarnchestplatedesertplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multitarnchestplatedesertplatecarrierupgraded_chestplate|miklos_military_armor_r:multitarnchestplatedesertplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:multitarnuniform_chestplate|miklos_military_armor_r:multitarnuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:og_107chestplatebelt_chestplate|miklos_military_armor_r:og_107chestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:og_107chestplatemedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:og_107uniform_chestplate|miklos_military_armor_r:og_107uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:olvvestdesertwz_93_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:olvvestdesertwz_93upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:olvvestwz_93_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:olvvestwz_93upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:partizanchestplatebelt_chestplate|miklos_military_armor_r:partizanchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:partizanuniform_chestplate|miklos_military_armor_r:partizanuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:pasgtdesertcamovest_chestplate|miklos_military_armor_r:pasgtdesertcamovest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:pasgtvest_chestplate|miklos_military_armor_r:pasgtvest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarrierblack_chestplate|miklos_military_armor_r:platecarrierblack_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarrierblackupgraded_chestplate|miklos_military_armor_r:platecarrierblackupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarrierdesert_chestplate|miklos_military_armor_r:platecarrierdesert_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarrierdesertupgraded_chestplate|miklos_military_armor_r:platecarrierdesertupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarriergreen_chestplate|miklos_military_armor_r:platecarriergreen_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarriergreenupgraded_chestplate|miklos_military_armor_r:platecarriergreenupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarriermarpat_chestplate|miklos_military_armor_r:platecarriermarpat_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:platecarriermarpatupgraded_chestplate|miklos_military_armor_r:platecarriermarpatupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:polishprbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianbelt_chestplate|miklos_military_armor_r:russianbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianblackchestplatedefender_2_chestplate|miklos_military_armor_r:russianblackchestplatedefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianblackchestplatedefender_2black_chestplate|miklos_military_armor_r:russianblackchestplatedefender_2black_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianblackuniform_chestplate|miklos_military_armor_r:russianblackuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianhazmatchestplatebelt_2_chestplate|miklos_military_armor_r:russianhazmatchestplatebelt_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianhazmatuniform_chestplate|miklos_military_armor_r:russianhazmatuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianparachute_chestplate|miklos_military_armor_r:russianparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianparachuteopened_chestplate|miklos_military_armor_r:russianparachuteopened_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotchestplatebluebelt_chestplate|miklos_military_armor_r:russianpilotchestplatebluebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotchestplatetanbelt_chestplate|miklos_military_armor_r:russianpilotchestplatetanbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotuniformblue_chestplate|miklos_military_armor_r:russianpilotuniformblue_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotuniformtan_chestplate|miklos_military_armor_r:russianpilotuniformtan_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russiantankistchestplatebelt_chestplate|miklos_military_armor_r:russiantankistchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russiantankistuniform_chestplate|miklos_military_armor_r:russiantankistuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianwinterchestplate_6b_13_chestplate|miklos_military_armor_r:russianwinterchestplate_6b_13_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianwinterchestplate_6sh_117vest_chestplate|miklos_military_armor_r:russianwinterchestplate_6sh_117vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianwinteruniform_chestplate|miklos_military_armor_r:russianwinteruniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietbelt_3_chestplate|miklos_military_armor_r:sovietbelt_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietbelt_chestplate|miklos_military_armor_r:sovietbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietcommanderbelt_chestplate|miklos_military_armor_r:sovietcommanderbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviethazmatchestplatebelt_3_chestplate|miklos_military_armor_r:soviethazmatchestplatebelt_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviethazmatuniform_chestplate|miklos_military_armor_r:soviethazmatuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietmedicbelt_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietmedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietpilotchestplatestrap_chestplate|miklos_military_armor_r:sovietpilotchestplatestrap_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietpilotuniform_chestplate|miklos_military_armor_r:sovietpilotuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviettankistuniform_chestplate|miklos_military_armor_r:soviettankistuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviettankistuniformbeltrecipe_chestplate|miklos_military_armor_r:soviettankistuniformbeltrecipe_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:strichtarnchestplatebelt_chestplate|miklos_military_armor_r:strichtarnchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:strichtarnuniform_chestplate|miklos_military_armor_r:strichtarnuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:tropentarnchestplatedesertplatecarrier_chestplate|miklos_military_armor_r:tropentarnchestplatedesertplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:tropentarnchestplatedesertplatecarrierupgraded_chestplate|miklos_military_armor_r:tropentarnchestplatedesertplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tropentarnuniform_chestplate|miklos_military_armor_r:tropentarnuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ttskochestplate_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ttskochestplatebelt_chestplate|miklos_military_armor_r:ttskochestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ttskouniform_chestplate|miklos_military_armor_r:ttskouniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "miklos_military_armor_r:uconuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:un_multicamchestplatemulticamplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:un_multicamchestplatemulticamplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:un_multicamuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:unwoodlanduniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:unwoodlanduniformbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usabelt_chestplate|miklos_military_armor_r:usabelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usahazmatbelt_chestplate|miklos_military_armor_r:usahazmatbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usahazmatchestplatebelt_chestplate|miklos_military_armor_r:usahazmatchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usahazmatuniform_chestplate|miklos_military_armor_r:usahazmatuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usamedicbelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usapilotuniform_chestplate|miklos_military_armor_r:usapilotuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_12_chestplate|miklos_military_armor_r:vest_6b_12_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_13emr_chestplate|miklos_military_armor_r:vest_6b_13emr_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_13tan_chestplate|miklos_military_armor_r:vest_6b_13tan_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_23_chestplate|miklos_military_armor_r:vest_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_23upgraded_chestplate|miklos_military_armor_r:vest_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_2_chestplate|miklos_military_armor_r:vest_6b_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_2olive_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_3_chestplate|miklos_military_armor_r:vest_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_45_chestplate|miklos_military_armor_r:vest_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_45upgraded_chestplate|miklos_military_armor_r:vest_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_46_chestplate|miklos_military_armor_r:vest_6b_46_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_46upgraded_chestplate|miklos_military_armor_r:vest_6b_46upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_4_chestplate|miklos_military_armor_r:vest_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_5_chestplate|miklos_military_armor_r:vest_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6b_5green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6sh_117_chestplate|miklos_military_armor_r:vest_6sh_117_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vest_6sh_117desert_chestplate|miklos_military_armor_r:vest_6sh_117desert_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vest_korsarm_3_chestplate|miklos_military_armor_r:vest_korsarm_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vestdefender_2_chestplate|miklos_military_armor_r:vestdefender_2_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vestdefender_2black_chestplate|miklos_military_armor_r:vestdefender_2black_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vestdesert_6b_45_chestplate|miklos_military_armor_r:vestdesert_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vestdesert_6b_45classicupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vestdesert_6b_45upgraded_chestplate|miklos_military_armor_r:vestdesert_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vestlifchik_chestplate|miklos_military_armor_r:vestlifchik_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vestplatecarriermm_14_chestplate|miklos_military_armor_r:vestplatecarriermm_14_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vestplatecarriermm_14upgraded_chestplate|miklos_military_armor_r:vestplatecarriermm_14upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vestubv_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vestun_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vestusgi_chestplate|miklos_military_armor_r:vestusgi_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplate_6b_3_chestplate|miklos_military_armor_r:vsr_93chestplate_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplate_6b_4_chestplate|miklos_military_armor_r:vsr_93chestplate_6b_4_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplate_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplate_6b_5_chestplate|miklos_military_armor_r:vsr_93chestplate_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplatemc_6b_3_chestplate|miklos_military_armor_r:vsr_93chestplatemc_6b_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplatemc_6b_4green_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplatemc_6b_5_chestplate|miklos_military_armor_r:vsr_93chestplatemc_6b_5_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93chestplatemc_chestplate|miklos_military_armor_r:vsr_93chestplatemc_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93uniform_chestplate|miklos_military_armor_r:vsr_93uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60chestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60mlokchestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60mlokuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_85chestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_85uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vz_95chestplategreenplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vz_95chestplategreenplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vz_95chestplatemulticamplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:vz_95chestplatemulticamplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_95chestplateubv_3_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_95uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winter_emrchestplateparachute_chestplate|miklos_military_armor_r:winter_emrchestplateparachute_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winter_emrchestplateparachuteopened_chestplate|miklos_military_armor_r:winter_emrchestplateparachuteopened_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremrchestplate_6b_23_chestplate|miklos_military_armor_r:winteremrchestplate_6b_23_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremrchestplate_6b_23upgraded_chestplate|miklos_military_armor_r:winteremrchestplate_6b_23upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremrchestplate_6b_45_chestplate|miklos_military_armor_r:winteremrchestplate_6b_45_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremrchestplate_6b_45upgraded_chestplate|miklos_military_armor_r:winteremrchestplate_6b_45upgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremruniform_chestplate|miklos_military_armor_r:winteremruniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:winterflecktarnchestplategreenplatecarrier_chestplate|miklos_military_armor_r:winterflecktarnchestplategreenplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:winterflecktarnchestplategreenplatecarrierupgraded_chestplate|miklos_military_armor_r:winterflecktarnchestplategreenplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:winterflecktarnuniform_chestplate|miklos_military_armor_r:winterflecktarnuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamchestplateplatecarriergreen_chestplate|miklos_military_armor_r:wintermulticamchestplateplatecarriergreen_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamchestplateplatecarriergreenupgraded_chestplate|miklos_military_armor_r:wintermulticamchestplateplatecarriergreenupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamchestplateplatecarriermulticam_chestplate|miklos_military_armor_r:wintermulticamchestplateplatecarriermulticam_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamchestplateplatecarriermulticamupgraded_chestplate|miklos_military_armor_r:wintermulticamchestplateplatecarriermulticamupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamuniform_chestplate|miklos_military_armor_r:wintermulticamuniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_68chestplatebelt_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_68uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93chestplateolvwz_93vest_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93chestplateolvwz_93vestun_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93chestplateolvwz_93vestupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93chestplateolvwz_93vestupgradedun_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wz_93fabricchestplategreenplatecarrier_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wz_93fabricchestplategreenplatecarrierupgraded_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93uniform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93ununiform_chestplate",
+   "count": 1,
+   "price": 700,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:acuuniform_leggings|miklos_military_armor_r:acuuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:adidasuniform_leggings|miklos_military_armor_r:adidasuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:berezkasumrakuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:bwmoleskinuniform_leggings|miklos_military_armor_r:bwmoleskinuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniform_leggings|miklos_military_armor_r:csouuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:csouuniformsniper_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:dcuuniform_leggings|miklos_military_armor_r:dcuuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertcamouniform_leggings|miklos_military_armor_r:desertcamouniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:desertmarpatuniform_leggings|miklos_military_armor_r:desertmarpatuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertvz_95uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertwz_93uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:dubokuniform_leggings|miklos_military_armor_r:dubokuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emrdesertuniform_leggings|miklos_military_armor_r:emrdesertuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniform_leggings|miklos_military_armor_r:emruniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:emruniformribbon_leggings|miklos_military_armor_r:emruniformribbon_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:erdluniform_leggings|miklos_military_armor_r:erdluniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:flecktarnuniform_leggings|miklos_military_armor_r:flecktarnuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:florauniform_leggings|miklos_military_armor_r:florauniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:goldenberezkauniform_leggings|miklos_military_armor_r:goldenberezkauniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:gorkauniform_leggings|miklos_military_armor_r:gorkauniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:klmkuniform_leggings|miklos_military_armor_r:klmkuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_69uniform_leggings|miklos_military_armor_r:m_69uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:m_81woodlanduniform_leggings|miklos_military_armor_r:m_81woodlanduniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:m_88afghankauniform_leggings|miklos_military_armor_r:m_88afghankauniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:marpatuniform_leggings|miklos_military_armor_r:marpatuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:mm_14uniform_leggings|miklos_military_armor_r:mm_14uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:multicamuniform_leggings|miklos_military_armor_r:multicamuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:multitarnuniform_leggings|miklos_military_armor_r:multitarnuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:og_107uniform_leggings|miklos_military_armor_r:og_107uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:partizanuniform_leggings|miklos_military_armor_r:partizanuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianblackuniform_leggings|miklos_military_armor_r:russianblackuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianhazmatuniform_leggings|miklos_military_armor_r:russianhazmatuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotuniformblue_leggings|miklos_military_armor_r:russianpilotuniformblue_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianpilotuniformtan_leggings|miklos_military_armor_r:russianpilotuniformtan_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russiantankistuniform_leggings|miklos_military_armor_r:russiantankistuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:russianwinteruniform_leggings|miklos_military_armor_r:russianwinteruniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviethazmatuniform_leggings|miklos_military_armor_r:soviethazmatuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:sovietpilotuniform_leggings|miklos_military_armor_r:sovietpilotuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:soviettankistuniform_leggings|miklos_military_armor_r:soviettankistuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:strichtarnuniform_leggings|miklos_military_armor_r:strichtarnuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:tropentarnuniform_leggings|miklos_military_armor_r:tropentarnuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:ttskouniform_leggings|miklos_military_armor_r:ttskouniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "miklos_military_armor_r:uconuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usahazmatuniform_leggings|miklos_military_armor_r:usahazmatuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:usapilotuniform_leggings|miklos_military_armor_r:usapilotuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:vsr_93uniform_leggings|miklos_military_armor_r:vsr_93uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60mlokuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_60uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_85uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:vz_95uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "rubezh",
+   "type": "item",
+   "id": "mm_armor:winteremruniform_leggings|miklos_military_armor_r:winteremruniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:winterflecktarnuniform_leggings|miklos_military_armor_r:winterflecktarnuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "egida",
+   "type": "item",
+   "id": "mm_armor:wintermulticamuniform_leggings|miklos_military_armor_r:wintermulticamuniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_68uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:wz_93uniform_leggings",
+   "count": 1,
+   "price": 300,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:blackboots_boots|miklos_military_armor_r:blackboots_boots",
+   "count": 1,
+   "price": 200,
+   "enabled": true
+  },
+  {
+   "category": "armor",
+   "faction": "all",
+   "type": "item",
+   "id": "mm_armor:desertboots_boots|miklos_military_armor_r:desertboots_boots",
+   "count": 1,
+   "price": 200,
    "enabled": true
   }
  ]

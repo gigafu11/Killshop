@@ -16,6 +16,10 @@ public class ShopScreen extends Screen {
     private static final String[] NAMES = {"Оружие", "Боеприпасы", "Броня", "Техника", "Еда", "Снаряж.", "Блоки"};
     private static final int ROW = 24;
 
+    private static final String[] SLOT_IDS = {"", "_helmet", "_chestplate", "_leggings", "_boots"};
+    private static final String[] SLOT_NAMES = {"Все", "Шлемы", "Торс", "Штаны", "Ботинки"};
+    private static int slot;
+
     private static Network.State state;
     private static int tab, page;
 
@@ -31,11 +35,14 @@ public class ShopScreen extends Screen {
 
     private int panelW() { return Math.min(width - 16, 420); }
     private int left() { return (width - panelW()) / 2; }
-    private int rows() { return Math.max(1, (height - 100) / ROW); }
+    private int rows() { return Math.max(1, (height - 48 - top()) / ROW); }
+    /** В разделе брони под вкладками есть ещё ряд фильтров. */
+    private int top() { return IDS[tab].equals("armor") ? 70 : 52; }
 
     private List<Catalog.Offer> visible() {
         List<Catalog.Offer> list = new ArrayList<>();
-        if (state != null) for (Catalog.Offer o : state.offers()) if (o.category().equals(IDS[tab])) list.add(o);
+        if (state != null) for (Catalog.Offer o : state.offers()) if (o.category().equals(IDS[tab])
+                && (!IDS[tab].equals("armor") || o.key().contains(SLOT_IDS[slot]))) list.add(o);
         return list;
     }
 
@@ -52,10 +59,20 @@ public class ShopScreen extends Screen {
             b.active = i != tab;
             addRenderableWidget(b);
         }
+        if (IDS[tab].equals("armor")) {
+            int sw = w / SLOT_IDS.length;
+            for (int i = 0; i < SLOT_IDS.length; i++) {
+                int n = i;
+                Button b = Button.builder(Component.literal(SLOT_NAMES[i]), btn -> { slot = n; page = 0; rebuildWidgets(); })
+                        .bounds(x + i * sw, 49, sw - 2, 18).build();
+                b.active = i != slot;
+                addRenderableWidget(b);
+            }
+        }
         List<Catalog.Offer> list = visible();
         for (int i = 0; i < rows() && page * rows() + i < list.size(); i++) {
             Catalog.Offer o = list.get(page * rows() + i);
-            int y = 52 + i * ROW;
+            int y = top() + i * ROW;
             Button buy = Button.builder(Component.literal("Купить"), btn -> Network.request(o.key()))
                     .bounds(x + w - 56, y + 2, 52, 18).build();
             buy.active = state.balance() >= o.price();
@@ -111,7 +128,7 @@ public class ShopScreen extends Screen {
         Catalog.Offer hovered = null;
         for (int i = 0; i < rows() && page * rows() + i < list.size(); i++) {
             Catalog.Offer o = list.get(page * rows() + i);
-            int y = 52 + i * ROW;
+            int y = top() + i * ROW;
             g.fill(x, y, x + w, y + ROW - 2, 0xFF252C1B);
             g.renderItem(o.stack(), x + 3, y + 3);
             g.renderItemDecorations(font, o.stack(), x + 3, y + 3);
@@ -121,7 +138,7 @@ public class ShopScreen extends Screen {
             g.drawString(font, price, x + w - 118 - font.width(price), y + 7, 0xFFFFD447);
             if (mouseX >= x && mouseX < x + 22 && mouseY >= y && mouseY < y + ROW) hovered = o;
         }
-        if (state == null) g.drawCenteredString(font, "Загрузка...", width / 2, 60, 0xFFAAAAAA);
+        if (state == null) g.drawCenteredString(font, "Загрузка...", width / 2, top() + 8, 0xFFAAAAAA);
         else if (state.team() < 0) g.drawCenteredString(font, "Сначала вступи в команду", width / 2, 60, 0xFFFF7777);
         else if (list.isEmpty()) g.drawCenteredString(font, "Здесь пока пусто", width / 2, 60, 0xFFAAAAAA);
         g.drawCenteredString(font, (page + 1) + "/" + pages(), x + w - 45, height - 19, 0xFFAAAAAA);

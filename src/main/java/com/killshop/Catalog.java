@@ -55,7 +55,7 @@ public final class Catalog {
     }
 
     public static void reload() {
-        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v4.json");
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v5.json");
         try {
             if (!Files.exists(path)) {
                 Files.createDirectories(path.getParent());
@@ -67,7 +67,7 @@ public final class Catalog {
                 file = new Gson().fromJson(r, File.class);
             }
         } catch (Exception e) {
-            System.err.println("[killshop] Ошибка в catalog_v4.json: " + e);
+            System.err.println("[killshop] Ошибка в catalog_v5.json: " + e);
             if (file == null) file = new File();
         }
     }

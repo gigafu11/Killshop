@@ -4,8 +4,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
 
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 /** Пушки из паков TaCZ (maxstuff). Через отражение, чтобы не подключать TaCZ при сборке. */
 public final class TaczCompat {
@@ -43,6 +42,27 @@ public final class TaczCompat {
             tag.putString("GunFireMode", "SEMI");
         }
         tag.putInt("GunCurrentAmmoCount", 0);
+        return stack;
+    }
+
+    /** Все обвесы из всех установленных паков TaCZ. */
+    public static List<ResourceLocation> attachments() {
+        List<ResourceLocation> ids = new ArrayList<>();
+        try {
+            Class<?> api = Class.forName("com.tacz.guns.api.TimelessAPI");
+            for (Object o : (Set<?>) api.getMethod("getAllCommonAttachmentIndex").invoke(null)) {
+                ids.add((ResourceLocation) ((Map.Entry<?, ?>) o).getKey());
+            }
+        } catch (Exception e) {
+            return List.of();
+        }
+        ids.sort(Comparator.comparing(ResourceLocation::toString));
+        return ids;
+    }
+
+    public static ItemStack attachmentStack(ResourceLocation id) {
+        ItemStack stack = Catalog.item("tacz:attachment");
+        if (!stack.isEmpty()) stack.getOrCreateTag().putString("AttachmentId", id.toString());
         return stack;
     }
 

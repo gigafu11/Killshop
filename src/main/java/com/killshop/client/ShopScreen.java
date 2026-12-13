@@ -12,8 +12,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ShopScreen extends Screen {
-    private static final String[] IDS = {"weapon", "ammo", "armor", "vehicle", "food", "gear", "blocks"};
-    private static final String[] NAMES = {"Оружие", "Боеприпасы", "Броня", "Техника", "Еда", "Снаряж.", "Блоки"};
+    private static final String[] IDS = {"weapon", "ammo", "armor", "vehicle", "food", "gear", "blocks", "attach"};
+    private static final String[] NAMES = {"Оружие", "Патроны", "Броня", "Техника", "Еда", "Снаряж.", "Блоки", "Обвесы"};
     private static final int ROW = 24;
 
     private static final String[] SLOT_IDS = {"", "_helmet", "_chestplate", "_leggings", "_boots"};
@@ -43,6 +43,7 @@ public class ShopScreen extends Screen {
         List<Catalog.Offer> list = new ArrayList<>();
         if (state != null) for (Catalog.Offer o : state.offers()) if (o.category().equals(IDS[tab])
                 && (!IDS[tab].equals("armor") || o.key().contains(SLOT_IDS[slot]))) list.add(o);
+        if (IDS[tab].equals("armor")) list.sort(java.util.Comparator.comparingInt(Catalog.Offer::price));
         return list;
     }
 
@@ -133,6 +134,7 @@ public class ShopScreen extends Screen {
             g.renderItem(o.stack(), x + 3, y + 3);
             g.renderItemDecorations(font, o.stack(), x + 3, y + 3);
             String name = o.stack().getHoverName().getString() + (o.count() > 1 ? " ×" + o.count() : "");
+            if (o.stack().getItem() instanceof net.minecraft.world.item.ArmorItem armor) name = "[+" + armor.getDefense() + "] " + name;
             g.drawString(font, font.plainSubstrByWidth(name, w - 200), x + 24, y + 7, 0xFFE8E8D8);
             String price = String.valueOf(o.price());
             g.drawString(font, price, x + w - 118 - font.width(price), y + 7, 0xFFFFD447);

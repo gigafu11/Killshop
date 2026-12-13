@@ -6,6 +6,7 @@ import net.minecraft.nbt.ListTag;
 import net.minecraft.nbt.TagParser;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.fml.loading.FMLPaths;
@@ -25,6 +26,11 @@ public final class Catalog {
         public int captureReward = 250;
         public int taczAmmoCount = 30;
         public int taczAmmoPrice = 60;
+        public int attachmentPrice = 250;
+        /** Цена брони при price = 0: base + защита² * defense + твёрдость * toughness */
+        public int armorBasePrice = 100;
+        public int armorDefensePrice = 60;
+        public int armorToughnessPrice = 300;
     }
 
     /** Одна строка config/killshop/catalog.json */
@@ -55,7 +61,7 @@ public final class Catalog {
     }
 
     public static void reload() {
-        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v5.json");
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v6.json");
         try {
             if (!Files.exists(path)) {
                 Files.createDirectories(path.getParent());
@@ -100,12 +106,18 @@ public final class Catalog {
                     }
                 }
                 String key = i + "/" + e.id;
-                out.put(key, new Offer(key, e.category, e.price, stack, Math.max(1, e.count), ammoKey));
+                int price = e.price > 0 ? e.price : armorPrice(stack);
+                out.put(key, new Offer(key, e.category, price, stack, Math.max(1, e.count), ammoKey));
             } catch (Exception ex) {
                 System.err.println("[killshop] Пропущен товар " + e.id + ": " + ex.getMessage());
             }
         }
         ammo.forEach(o -> out.put(o.key(), o));
+        for (ResourceLocation id : TaczCompat.attachments()) {
+            if (id.getPath().contains("loudener")) continue;
+            ItemStack s = TaczCompat.attachmentStack(id);
+            if (!s.isEmpty()) out.put("att/" + id, new Offer("att/" + id, "attach", file.settings.attachmentPrice, s, 1, ""));
+        }
         return out;
     }
 
@@ -129,6 +141,14 @@ public final class Catalog {
             }
         }
         return ItemStack.EMPTY;
+    }
+
+    /** Чем лучше броня, тем дороже. */
+    private static int armorPrice(ItemStack stack) {
+        Settings s = file.settings;
+        if (!(stack.getItem() instanceof ArmorItem armor)) return 400;
+        int d = armor.getDefense();
+        return s.armorBasePrice + d * d * s.armorDefensePrice + Math.round(armor.getToughness() * s.armorToughnessPrice);
     }
 
     /** Аккумуляторы и всё, что хранит энергию, продаются заряженными. */

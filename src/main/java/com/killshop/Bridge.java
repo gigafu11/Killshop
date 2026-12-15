@@ -34,6 +34,19 @@ public final class Bridge {
         }
     }
 
+    /** Чанки-базы: ключ чанка -> чья база. */
+    @SuppressWarnings("unchecked")
+    public static Map<Long, Integer> bases(MinecraftServer server) {
+        try {
+            Class<?> c = Class.forName("com.killcounter.data.TerritoryData");
+            Object data = c.getMethod("get", MinecraftServer.class).invoke(null, server);
+            return (Map<Long, Integer>) c.getMethod("bases").invoke(data);
+        } catch (Exception e) {
+            warn(e);
+            return Map.of();
+        }
+    }
+
     private static void warn(Exception e) {
         if (!warned) {
             warned = true;

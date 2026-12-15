@@ -25,6 +25,23 @@ public class Wallet extends SavedData {
         setDirty();
     }
 
+    /** Когда фракция снова сможет купить технику (игровые тики). */
+    private final Map<String, Long> cooldowns = new HashMap<>();
+
+    public long cooldownEnd(String key) {
+        return cooldowns.getOrDefault(key, 0L);
+    }
+
+    public void setCooldown(String key, long end) {
+        cooldowns.put(key, end);
+        setDirty();
+    }
+
+    public void clearCooldowns() {
+        cooldowns.clear();
+        setDirty();
+    }
+
     public void reset(UUID id) {
         money.remove(id);
         setDirty();
@@ -32,13 +49,17 @@ public class Wallet extends SavedData {
 
     private static Wallet load(CompoundTag tag) {
         Wallet w = new Wallet();
-        for (String key : tag.getAllKeys()) w.money.put(UUID.fromString(key), tag.getLong(key));
+        for (String key : tag.getAllKeys()) {
+            if (key.startsWith("cd:")) w.cooldowns.put(key.substring(3), tag.getLong(key));
+            else w.money.put(UUID.fromString(key), tag.getLong(key));
+        }
         return w;
     }
 
     @Override
     public CompoundTag save(CompoundTag tag) {
         money.forEach((id, v) -> tag.putLong(id.toString(), v));
+        cooldowns.forEach((key, v) -> tag.putLong("cd:" + key, v));
         return tag;
     }
 }

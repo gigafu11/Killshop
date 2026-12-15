@@ -1,8 +1,9 @@
 {
  "settings": {
-  "startBalance": 2000,
-  "killReward": 150,
-  "captureReward": 250,
+  "startBalance": 3500,
+  "killReward": 250,
+  "captureReward": 180,
+  "captureEnemyReward": 500,
   "taczAmmoCount": 30,
   "taczAmmoPrice": 60
  },
@@ -41,7 +42,7 @@
    "type": "gun",
    "id": "maxstuff:vityas",
    "count": 1,
-   "price": 600,
+   "price": 550,
    "enabled": true
   },
   {
@@ -59,7 +60,7 @@
    "type": "gun",
    "id": "maxstuff:saiga9",
    "count": 1,
-   "price": 600,
+   "price": 550,
    "enabled": true
   },
   {
@@ -68,7 +69,7 @@
    "type": "gun",
    "id": "maxstuff:ak74",
    "count": 1,
-   "price": 900,
+   "price": 700,
    "enabled": true
   },
   {
@@ -77,7 +78,7 @@
    "type": "gun",
    "id": "maxstuff:ak74m",
    "count": 1,
-   "price": 1000,
+   "price": 800,
    "enabled": true
   },
   {
@@ -86,7 +87,7 @@
    "type": "gun",
    "id": "maxstuff:ak12",
    "count": 1,
-   "price": 1300,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -95,7 +96,7 @@
    "type": "gun",
    "id": "maxstuff:ak15",
    "count": 1,
-   "price": 1400,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -104,7 +105,7 @@
    "type": "gun",
    "id": "maxstuff:ak308",
    "count": 1,
-   "price": 1700,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -113,7 +114,7 @@
    "type": "gun",
    "id": "maxstuff:ak9",
    "count": 1,
-   "price": 1300,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -131,7 +132,7 @@
    "type": "gun",
    "id": "maxstuff:rpk_74m",
    "count": 1,
-   "price": 1600,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -140,7 +141,7 @@
    "type": "gun",
    "id": "maxstuff:rpk16",
    "count": 1,
-   "price": 1800,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -158,7 +159,7 @@
    "type": "gun",
    "id": "maxstuff:dragonuv_svdm",
    "count": 1,
-   "price": 2200,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -176,7 +177,7 @@
    "type": "gun",
    "id": "maxstuff:m17",
    "count": 1,
-   "price": 250,
+   "price": 300,
    "enabled": true
   },
   {
@@ -185,7 +186,7 @@
    "type": "gun",
    "id": "maxstuff:mk23",
    "count": 1,
-   "price": 350,
+   "price": 300,
    "enabled": true
   },
   {
@@ -194,7 +195,7 @@
    "type": "gun",
    "id": "maxstuff:hk_mp5k",
    "count": 1,
-   "price": 600,
+   "price": 550,
    "enabled": true
   },
   {
@@ -203,7 +204,7 @@
    "type": "gun",
    "id": "maxstuff:mp7",
    "count": 1,
-   "price": 800,
+   "price": 550,
    "enabled": true
   },
   {
@@ -212,7 +213,7 @@
    "type": "gun",
    "id": "maxstuff:ump9",
    "count": 1,
-   "price": 700,
+   "price": 550,
    "enabled": true
   },
   {
@@ -221,7 +222,7 @@
    "type": "gun",
    "id": "maxstuff:colt_933",
    "count": 1,
-   "price": 900,
+   "price": 700,
    "enabled": true
   },
   {
@@ -230,7 +231,7 @@
    "type": "gun",
    "id": "maxstuff:m16a3",
    "count": 1,
-   "price": 1000,
+   "price": 700,
    "enabled": true
   },
   {
@@ -239,7 +240,7 @@
    "type": "gun",
    "id": "maxstuff:g36",
    "count": 1,
-   "price": 1100,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -248,7 +249,7 @@
    "type": "gun",
    "id": "maxstuff:mk18",
    "count": 1,
-   "price": 1300,
+   "price": 700,
    "enabled": true
   },
   {
@@ -257,7 +258,7 @@
    "type": "gun",
    "id": "maxstuff:hk416c",
    "count": 1,
-   "price": 1400,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -266,7 +267,7 @@
    "type": "gun",
    "id": "maxstuff:hk417",
    "count": 1,
-   "price": 1700,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -275,7 +276,7 @@
    "type": "gun",
    "id": "maxstuff:scar_sbr",
    "count": 1,
-   "price": 1600,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -284,7 +285,7 @@
    "type": "gun",
    "id": "maxstuff:sr16",
    "count": 1,
-   "price": 1300,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -293,7 +294,7 @@
    "type": "gun",
    "id": "maxstuff:m870t",
    "count": 1,
-   "price": 900,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -302,7 +303,7 @@
    "type": "gun",
    "id": "maxstuff:scar_hamr",
    "count": 1,
-   "price": 1800,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -311,7 +312,7 @@
    "type": "gun",
    "id": "maxstuff:msr",
    "count": 1,
-   "price": 2200,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -320,7 +321,7 @@
    "type": "gun",
    "id": "maxstuff:ai_awp",
    "count": 1,
-   "price": 2600,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -329,7 +330,7 @@
    "type": "gun",
    "id": "maxstuff:m82a2",
    "count": 1,
-   "price": 3500,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -338,7 +339,7 @@
    "type": "gun",
    "id": "maxstuff:m320t",
    "count": 1,
-   "price": 1500,
+   "price": 2500,
    "enabled": true
   },
   {
@@ -356,7 +357,7 @@
    "type": "item",
    "id": "superbwarfare:igla_9k38",
    "count": 1,
-   "price": 3000,
+   "price": 4000,
    "enabled": true
   },
   {
@@ -365,7 +366,7 @@
    "type": "item",
    "id": "superbwarfare:m_79",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -374,7 +375,7 @@
    "type": "item",
    "id": "superbwarfare:hand_grenade",
    "count": 1,
-   "price": 200,
+   "price": 250,
    "enabled": true
   },
   {
@@ -383,7 +384,7 @@
    "type": "item",
    "id": "superbwarfare:rgo_grenade",
    "count": 1,
-   "price": 250,
+   "price": 300,
    "enabled": true
   },
   {
@@ -437,7 +438,7 @@
    "type": "item",
    "id": "superbwarfare:heavy_ammo",
    "count": 30,
-   "price": 120,
+   "price": 150,
    "enabled": true
   },
   {
@@ -446,7 +447,7 @@
    "type": "item",
    "id": "superbwarfare:grenade_40mm",
    "count": 4,
-   "price": 200,
+   "price": 350,
    "enabled": true
   },
   {
@@ -455,7 +456,7 @@
    "type": "item",
    "id": "superbwarfare:small_shell_ap",
    "count": 4,
-   "price": 250,
+   "price": 300,
    "enabled": true
   },
   {
@@ -464,7 +465,7 @@
    "type": "item",
    "id": "superbwarfare:small_shell_he",
    "count": 4,
-   "price": 250,
+   "price": 300,
    "enabled": true
   },
   {
@@ -473,7 +474,7 @@
    "type": "item",
    "id": "superbwarfare:large_shell_ap",
    "count": 2,
-   "price": 300,
+   "price": 600,
    "enabled": true
   },
   {
@@ -482,7 +483,7 @@
    "type": "item",
    "id": "superbwarfare:large_shell_he",
    "count": 2,
-   "price": 300,
+   "price": 600,
    "enabled": true
   },
   {
@@ -490,8 +491,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:medium_anti_ground_missile",
-   "count": 2,
-   "price": 600,
+   "count": 1,
+   "price": 900,
    "enabled": true
   },
   {
@@ -499,8 +500,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:medium_anti_air_missile",
-   "count": 2,
-   "price": 600,
+   "count": 1,
+   "price": 900,
    "enabled": true
   },
   {
@@ -508,8 +509,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:small_rocket",
-   "count": 2,
-   "price": 200,
+   "count": 4,
+   "price": 400,
    "enabled": true
   },
   {
@@ -518,7 +519,7 @@
    "type": "item",
    "id": "superbwarfare:rpg_rocket_standard",
    "count": 1,
-   "price": 300,
+   "price": 350,
    "enabled": true
   },
   {
@@ -527,7 +528,7 @@
    "type": "item",
    "id": "superbwarfare:rpg_rocket_tbg",
    "count": 1,
-   "price": 500,
+   "price": 600,
    "enabled": true
   },
   {
@@ -563,8 +564,9 @@
    "type": "vehicle",
    "id": "superbwarfare:bmp_2",
    "count": 1,
-   "price": 5000,
-   "enabled": true
+   "price": 7000,
+   "enabled": true,
+   "cooldown": 15
   },
   {
    "category": "vehicle",
@@ -572,8 +574,9 @@
    "type": "vehicle",
    "id": "superbwarfare:t_90a",
    "count": 1,
-   "price": 9000,
-   "enabled": true
+   "price": 12000,
+   "enabled": true,
+   "cooldown": 25
   },
   {
    "category": "vehicle",
@@ -581,8 +584,9 @@
    "type": "vehicle",
    "id": "superbwarfare:mi_28",
    "count": 1,
-   "price": 12000,
-   "enabled": true
+   "price": 15000,
+   "enabled": true,
+   "cooldown": 30
   },
   {
    "category": "vehicle",
@@ -590,8 +594,9 @@
    "type": "vehicle",
    "id": "superbwarfare:type_63",
    "count": 1,
-   "price": 3500,
-   "enabled": true
+   "price": 5000,
+   "enabled": true,
+   "cooldown": 15
   },
   {
    "category": "vehicle",
@@ -599,8 +604,9 @@
    "type": "vehicle",
    "id": "superbwarfare:m_1a_2",
    "count": 1,
-   "price": 9000,
-   "enabled": true
+   "price": 12000,
+   "enabled": true,
+   "cooldown": 25
   },
   {
    "category": "vehicle",
@@ -608,8 +614,9 @@
    "type": "vehicle",
    "id": "superbwarfare:tow",
    "count": 1,
-   "price": 3000,
-   "enabled": true
+   "price": 3500,
+   "enabled": true,
+   "cooldown": 10
   },
   {
    "category": "vehicle",
@@ -635,8 +642,9 @@
    "type": "vehicle",
    "id": "superbwarfare:sodayo_pick_up_hmg",
    "count": 1,
-   "price": 2500,
-   "enabled": true
+   "price": 3500,
+   "enabled": true,
+   "cooldown": 8
   },
   {
    "category": "vehicle",
@@ -644,7 +652,7 @@
    "type": "vehicle",
    "id": "superbwarfare:speedboat",
    "count": 1,
-   "price": 2000,
+   "price": 1500,
    "enabled": true
   },
   {
@@ -671,8 +679,9 @@
    "type": "item",
    "id": "skyfront:shahed_136",
    "count": 1,
-   "price": 1500,
-   "enabled": true
+   "price": 2000,
+   "enabled": true,
+   "cooldown": 5
   },
   {
    "category": "vehicle",
@@ -680,8 +689,9 @@
    "type": "item",
    "id": "skyfront:jet_shahed",
    "count": 1,
-   "price": 2500,
-   "enabled": true
+   "price": 3500,
+   "enabled": true,
+   "cooldown": 10
   },
   {
    "category": "vehicle",
@@ -698,7 +708,7 @@
    "type": "item",
    "id": "skyfront:kvn_drone_500",
    "count": 1,
-   "price": 700,
+   "price": 800,
    "enabled": true
   },
   {
@@ -725,8 +735,9 @@
    "type": "item",
    "id": "skyfront:bayraktar_drone",
    "count": 1,
-   "price": 5000,
-   "enabled": true
+   "price": 10000,
+   "enabled": true,
+   "cooldown": 30
   },
   {
    "category": "vehicle",
@@ -743,8 +754,9 @@
    "type": "item",
    "id": "skyfront:flamingo",
    "count": 1,
-   "price": 4000,
-   "enabled": true
+   "price": 6000,
+   "enabled": true,
+   "cooldown": 20
   },
   {
    "category": "vehicle",
@@ -752,7 +764,7 @@
    "type": "item",
    "id": "skyfront:interceptor_drone",
    "count": 1,
-   "price": 800,
+   "price": 700,
    "enabled": true
   },
   {
@@ -761,7 +773,7 @@
    "type": "item",
    "id": "skyfront:fpv_drone",
    "count": 1,
-   "price": 500,
+   "price": 600,
    "enabled": true
   },
   {
@@ -770,7 +782,7 @@
    "type": "item",
    "id": "skyfront:drone",
    "count": 1,
-   "price": 600,
+   "price": 800,
    "enabled": true
   },
   {
@@ -851,7 +863,7 @@
    "type": "item",
    "id": "superbwarfare:repair_tool",
    "count": 1,
-   "price": 200,
+   "price": 400,
    "enabled": true
   },
   {
@@ -887,7 +899,7 @@
    "type": "item",
    "id": "superbwarfare:large_battery_pack",
    "count": 1,
-   "price": 400,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -896,7 +908,7 @@
    "type": "item",
    "id": "superbwarfare:medium_battery_pack",
    "count": 1,
-   "price": 200,
+   "price": 3750,
    "enabled": true
   },
   {
@@ -914,7 +926,7 @@
    "type": "item",
    "id": "superbwarfare:claymore_mine",
    "count": 1,
-   "price": 250,
+   "price": 300,
    "enabled": true
   },
   {
@@ -923,7 +935,7 @@
    "type": "item",
    "id": "superbwarfare:tm_62",
    "count": 1,
-   "price": 300,
+   "price": 500,
    "enabled": true
   },
   {
@@ -950,7 +962,7 @@
    "type": "item",
    "id": "skyfront:reb",
    "count": 1,
-   "price": 1500,
+   "price": 2500,
    "enabled": true
   },
   {
@@ -986,7 +998,7 @@
    "type": "gun",
    "id": "maxstuff:glock_54",
    "count": 1,
-   "price": 600,
+   "price": 300,
    "enabled": true
   },
   {
@@ -995,7 +1007,7 @@
    "type": "gun",
    "id": "maxstuff:af2011",
    "count": 1,
-   "price": 600,
+   "price": 300,
    "enabled": true
   },
   {
@@ -1004,7 +1016,7 @@
    "type": "gun",
    "id": "maxstuff:c96",
    "count": 1,
-   "price": 600,
+   "price": 300,
    "enabled": true
   },
   {
@@ -1013,7 +1025,7 @@
    "type": "gun",
    "id": "maxstuff:ro635",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1022,7 +1034,7 @@
    "type": "gun",
    "id": "maxstuff:colt_mars",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1031,7 +1043,7 @@
    "type": "gun",
    "id": "maxstuff:hk_mp5sd",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1040,7 +1052,7 @@
    "type": "gun",
    "id": "maxstuff:vector9",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1049,7 +1061,7 @@
    "type": "gun",
    "id": "maxstuff:ar57",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1058,7 +1070,7 @@
    "type": "gun",
    "id": "maxstuff:udp9",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1067,7 +1079,7 @@
    "type": "gun",
    "id": "maxstuff:sten",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1076,7 +1088,7 @@
    "type": "gun",
    "id": "maxstuff:aug_a3_para",
    "count": 1,
-   "price": 1500,
+   "price": 550,
    "enabled": true
   },
   {
@@ -1085,7 +1097,7 @@
    "type": "gun",
    "id": "maxstuff:m16a2",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1094,7 +1106,7 @@
    "type": "gun",
    "id": "maxstuff:qbz_97",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1103,7 +1115,7 @@
    "type": "gun",
    "id": "maxstuff:mk18_burst",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1112,7 +1124,7 @@
    "type": "gun",
    "id": "maxstuff:mk18_auto",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1121,7 +1133,7 @@
    "type": "gun",
    "id": "maxstuff:arp",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1130,7 +1142,7 @@
    "type": "gun",
    "id": "maxstuff:aug_a2",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1139,7 +1151,7 @@
    "type": "gun",
    "id": "maxstuff:aug_a3",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1148,7 +1160,7 @@
    "type": "gun",
    "id": "maxstuff:aug_a5",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1157,7 +1169,7 @@
    "type": "gun",
    "id": "maxstuff:brn10",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1166,7 +1178,7 @@
    "type": "gun",
    "id": "maxstuff:hk_g33",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1175,7 +1187,7 @@
    "type": "gun",
    "id": "maxstuff:honey_badger",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1184,7 +1196,7 @@
    "type": "gun",
    "id": "maxstuff:ak22",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1193,7 +1205,7 @@
    "type": "gun",
    "id": "maxstuff:aks74ub",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1202,7 +1214,7 @@
    "type": "gun",
    "id": "maxstuff:ak109",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1211,7 +1223,7 @@
    "type": "gun",
    "id": "maxstuff:ak108",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1220,7 +1232,7 @@
    "type": "gun",
    "id": "maxstuff:ak107",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1229,7 +1241,7 @@
    "type": "gun",
    "id": "maxstuff:ak19",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1238,7 +1250,7 @@
    "type": "gun",
    "id": "maxstuff:ar10b",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1247,7 +1259,7 @@
    "type": "gun",
    "id": "maxstuff:xm177",
    "count": 1,
-   "price": 1500,
+   "price": 300,
    "enabled": true
   },
   {
@@ -1256,7 +1268,7 @@
    "type": "gun",
    "id": "maxstuff:aa50beowulf",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1265,7 +1277,7 @@
    "type": "gun",
    "id": "maxstuff:sr15",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1274,7 +1286,7 @@
    "type": "gun",
    "id": "maxstuff:sks_wooden",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1283,7 +1295,7 @@
    "type": "gun",
    "id": "maxstuff:sks_golden",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1292,7 +1304,7 @@
    "type": "gun",
    "id": "maxstuff:adar2",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1301,7 +1313,7 @@
    "type": "gun",
    "id": "maxstuff:mk11",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1310,7 +1322,7 @@
    "type": "gun",
    "id": "maxstuff:mk47",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1319,7 +1331,7 @@
    "type": "gun",
    "id": "maxstuff:scar_pdw",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1328,7 +1340,7 @@
    "type": "gun",
    "id": "maxstuff:scar_15p",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1337,7 +1349,7 @@
    "type": "gun",
    "id": "maxstuff:ar762",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1346,7 +1358,7 @@
    "type": "gun",
    "id": "maxstuff:z80",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1355,7 +1367,7 @@
    "type": "gun",
    "id": "maxstuff:z15",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1364,7 +1376,7 @@
    "type": "gun",
    "id": "maxstuff:z15_a",
    "count": 1,
-   "price": 1500,
+   "price": 700,
    "enabled": true
   },
   {
@@ -1373,7 +1385,7 @@
    "type": "gun",
    "id": "maxstuff:beowulf_tcr",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1382,7 +1394,7 @@
    "type": "gun",
    "id": "maxstuff:ak_delta",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1391,7 +1403,7 @@
    "type": "gun",
    "id": "maxstuff:ak_alpha",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1400,7 +1412,7 @@
    "type": "gun",
    "id": "maxstuff:ar10",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1409,7 +1421,7 @@
    "type": "gun",
    "id": "maxstuff:ak63e",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1418,7 +1430,7 @@
    "type": "gun",
    "id": "maxstuff:ar18",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1427,7 +1439,7 @@
    "type": "gun",
    "id": "maxstuff:mojave223",
    "count": 1,
-   "price": 1500,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1436,7 +1448,7 @@
    "type": "gun",
    "id": "maxstuff:m1_garand",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1445,7 +1457,7 @@
    "type": "gun",
    "id": "maxstuff:m1_garand_tac",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1454,7 +1466,7 @@
    "type": "gun",
    "id": "maxstuff:kar98",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1463,7 +1475,7 @@
    "type": "gun",
    "id": "maxstuff:m231",
    "count": 1,
-   "price": 1500,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -1472,7 +1484,7 @@
    "type": "gun",
    "id": "maxstuff:rpk_74",
    "count": 1,
-   "price": 1500,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -1481,7 +1493,7 @@
    "type": "gun",
    "id": "maxstuff:quatro15",
    "count": 1,
-   "price": 1500,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -1490,7 +1502,7 @@
    "type": "gun",
    "id": "maxstuff:aug_hbar",
    "count": 1,
-   "price": 1500,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -1499,7 +1511,7 @@
    "type": "gun",
    "id": "maxstuff:dp28",
    "count": 1,
-   "price": 1500,
+   "price": 1900,
    "enabled": true
   },
   {
@@ -1508,7 +1520,7 @@
    "type": "gun",
    "id": "maxstuff:db_short_tactical",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1517,7 +1529,7 @@
    "type": "gun",
    "id": "maxstuff:db_50",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1526,7 +1538,7 @@
    "type": "gun",
    "id": "maxstuff:db_short_d",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1535,7 +1547,7 @@
    "type": "gun",
    "id": "maxstuff:db_long_d",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1544,7 +1556,7 @@
    "type": "gun",
    "id": "maxstuff:genesis12",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1553,7 +1565,7 @@
    "type": "gun",
    "id": "maxstuff:genesis12_dragons_breath",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1562,7 +1574,7 @@
    "type": "gun",
    "id": "maxstuff:genesis12_fl",
    "count": 1,
-   "price": 1500,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -1571,7 +1583,7 @@
    "type": "gun",
    "id": "maxstuff:gm6_lynx",
    "count": 1,
-   "price": 4000,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -1580,7 +1592,7 @@
    "type": "gun",
    "id": "maxstuff:mini_fix",
    "count": 1,
-   "price": 1500,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -1589,7 +1601,7 @@
    "type": "gun",
    "id": "maxstuff:scar_ssr",
    "count": 1,
-   "price": 1500,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -1598,7 +1610,7 @@
    "type": "gun",
    "id": "maxstuff:excaliber",
    "count": 1,
-   "price": 4000,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -1607,7 +1619,7 @@
    "type": "gun",
    "id": "maxstuff:dragonuv_svds",
    "count": 1,
-   "price": 1500,
+   "price": 1800,
    "enabled": true
   },
   {
@@ -1616,7 +1628,7 @@
    "type": "gun",
    "id": "maxstuff:ar338",
    "count": 1,
-   "price": 4000,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -1625,7 +1637,7 @@
    "type": "gun",
    "id": "maxstuff:bfg50",
    "count": 1,
-   "price": 4000,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -1634,7 +1646,7 @@
    "type": "gun",
    "id": "maxstuff:mk18_mjolnir",
    "count": 1,
-   "price": 4000,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -1643,7 +1655,7 @@
    "type": "gun",
    "id": "maxstuff:mrad",
    "count": 1,
-   "price": 4000,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -1652,7 +1664,7 @@
    "type": "gun",
    "id": "maxstuff:ai_aws",
    "count": 1,
-   "price": 4000,
+   "price": 3000,
    "enabled": true
   },
   {
@@ -1661,7 +1673,7 @@
    "type": "item",
    "id": "superbwarfare:javelin",
    "count": 1,
-   "price": 1800,
+   "price": 5000,
    "enabled": true
   },
   {
@@ -1704,27 +1716,9 @@
    "category": "gear",
    "faction": "all",
    "type": "item",
-   "id": "superbwarfare:cell",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "gear",
-   "faction": "all",
-   "type": "item",
-   "id": "superbwarfare:battery",
-   "count": 1,
-   "price": 300,
-   "enabled": true
-  },
-  {
-   "category": "gear",
-   "faction": "all",
-   "type": "item",
    "id": "superbwarfare:small_battery_pack",
    "count": 1,
-   "price": 300,
+   "price": 2500,
    "enabled": true
   },
   {
@@ -1733,7 +1727,7 @@
    "type": "item",
    "id": "superbwarfare:mortar_deployer",
    "count": 1,
-   "price": 400,
+   "price": 2000,
    "enabled": true
   },
   {
@@ -1760,8 +1754,9 @@
    "type": "item",
    "id": "superbwarfare:tow_deployer",
    "count": 1,
-   "price": 400,
-   "enabled": true
+   "price": 3500,
+   "enabled": true,
+   "cooldown": 10
   },
   {
    "category": "gear",
@@ -1796,7 +1791,7 @@
    "type": "item",
    "id": "superbwarfare:lunge_mine",
    "count": 1,
-   "price": 400,
+   "price": 600,
    "enabled": true
   },
   {
@@ -1805,7 +1800,7 @@
    "type": "item",
    "id": "superbwarfare:blu_43_mine",
    "count": 1,
-   "price": 400,
+   "price": 250,
    "enabled": true
   },
   {
@@ -1823,7 +1818,7 @@
    "type": "item",
    "id": "superbwarfare:ptkm_1r",
    "count": 1,
-   "price": 400,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -1841,7 +1836,7 @@
    "type": "item",
    "id": "superbwarfare:vehicle_reset_kit",
    "count": 1,
-   "price": 400,
+   "price": 2000,
    "enabled": true
   },
   {
@@ -1850,7 +1845,7 @@
    "type": "item",
    "id": "superbwarfare:drone",
    "count": 1,
-   "price": 400,
+   "price": 800,
    "enabled": true
   },
   {
@@ -1931,7 +1926,7 @@
    "type": "item",
    "id": "superbwarfare:medium_shell_ap",
    "count": 4,
-   "price": 300,
+   "price": 500,
    "enabled": true
   },
   {
@@ -1940,7 +1935,7 @@
    "type": "item",
    "id": "superbwarfare:medium_shell_he",
    "count": 4,
-   "price": 300,
+   "price": 500,
    "enabled": true
   },
   {
@@ -1949,7 +1944,7 @@
    "type": "item",
    "id": "superbwarfare:medium_shell_aa",
    "count": 4,
-   "price": 300,
+   "price": 500,
    "enabled": true
   },
   {
@@ -1957,8 +1952,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_shell_cm",
-   "count": 4,
-   "price": 300,
+   "count": 2,
+   "price": 900,
    "enabled": true
   },
   {
@@ -1966,8 +1961,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_shell_gs",
-   "count": 4,
-   "price": 300,
+   "count": 2,
+   "price": 600,
    "enabled": true
   },
   {
@@ -1975,8 +1970,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_shell_wp",
-   "count": 4,
-   "price": 300,
+   "count": 2,
+   "price": 900,
    "enabled": true
   },
   {
@@ -1985,7 +1980,7 @@
    "type": "item",
    "id": "superbwarfare:medium_rocket_ap",
    "count": 4,
-   "price": 300,
+   "price": 800,
    "enabled": true
   },
   {
@@ -1994,7 +1989,7 @@
    "type": "item",
    "id": "superbwarfare:medium_rocket_he",
    "count": 4,
-   "price": 300,
+   "price": 800,
    "enabled": true
   },
   {
@@ -2003,7 +1998,7 @@
    "type": "item",
    "id": "superbwarfare:medium_rocket_cm",
    "count": 4,
-   "price": 300,
+   "price": 1200,
    "enabled": true
   },
   {
@@ -2011,8 +2006,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_anti_air_missile",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 1400,
    "enabled": true
   },
   {
@@ -2020,8 +2015,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_anti_ground_missile",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 1400,
    "enabled": true
   },
   {
@@ -2029,8 +2024,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:javelin_missile",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 900,
    "enabled": true
   },
   {
@@ -2038,8 +2033,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:small_aerial_bomb",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 700,
    "enabled": true
   },
   {
@@ -2047,8 +2042,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:medium_aerial_bomb",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 1100,
    "enabled": true
   },
   {
@@ -2056,8 +2051,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:large_aerial_bomb",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 2000,
    "enabled": true
   },
   {
@@ -2065,8 +2060,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:swarm_drone",
-   "count": 4,
-   "price": 300,
+   "count": 1,
+   "price": 900,
    "enabled": true
   },
   {
@@ -2146,9 +2141,10 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:charging_station",
-   "count": 4,
-   "price": 25,
-   "enabled": true
+   "count": 1,
+   "price": 8000,
+   "enabled": true,
+   "cooldown": 30
   },
   {
    "category": "blocks",
@@ -2164,8 +2160,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:vehicle_deployer",
-   "count": 4,
-   "price": 25,
+   "count": 1,
+   "price": 6000,
    "enabled": true
   },
   {
@@ -2191,8 +2187,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:reforging_table",
-   "count": 4,
-   "price": 25,
+   "count": 1,
+   "price": 1500,
    "enabled": true
   },
   {
@@ -2200,8 +2196,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:vehicle_assembling_table",
-   "count": 4,
-   "price": 25,
+   "count": 1,
+   "price": 8000,
    "enabled": true
   },
   {
@@ -2209,8 +2205,8 @@
    "faction": "all",
    "type": "item",
    "id": "superbwarfare:biogas_generator",
-   "count": 4,
-   "price": 25,
+   "count": 1,
+   "price": 4000,
    "enabled": true
   },
   {
@@ -2570,7 +2566,7 @@
    "type": "item",
    "id": "survivorsarsenal:molotov",
    "count": 2,
-   "price": 200,
+   "price": 150,
    "enabled": true
   },
   {
@@ -2579,7 +2575,7 @@
    "type": "item",
    "id": "survivorsarsenal:frag_grenade",
    "count": 2,
-   "price": 200,
+   "price": 250,
    "enabled": true
   },
   {
@@ -2588,7 +2584,7 @@
    "type": "item",
    "id": "survivorsarsenal:incendiary_grenade",
    "count": 2,
-   "price": 200,
+   "price": 300,
    "enabled": true
   },
   {
@@ -3668,7 +3664,7 @@
    "type": "item",
    "id": "survivorsarsenal:c4",
    "count": 4,
-   "price": 100,
+   "price": 800,
    "enabled": true
   },
   {
@@ -3839,7 +3835,7 @@
    "type": "item",
    "id": "minecraft:obsidian",
    "count": 16,
-   "price": 50,
+   "price": 300,
    "enabled": true
   },
   {
@@ -3965,7 +3961,7 @@
    "type": "item",
    "id": "minecraft:tnt",
    "count": 8,
-   "price": 37,
+   "price": 400,
    "enabled": true
   },
   {

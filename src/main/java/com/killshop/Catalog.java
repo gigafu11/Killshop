@@ -21,16 +21,26 @@ import java.util.*;
 
 public final class Catalog {
     public static class Settings {
-        public int startBalance = 2000;
-        public int killReward = 150;
-        public int captureReward = 250;
+        public int startBalance = 3500;
+        public int killReward = 250;           // тому, кто убил
+        public int killTeamShare = 60;          // каждому союзнику за чужое убийство
+        public int repeatKillReward = 50;       // тот же игрок убит снова слишком быстро
+        public int repeatKillMinutes = 3;
+        public int captureReward = 180;         // КАЖДОМУ в команде за чанк, который был ничьим
+        public int captureEnemyReward = 500;    // КАЖДОМУ в команде за чанк, отбитый у врага
+        public int captureStandingBonus = 20;   // добавка тем, кто стоял в чанке
+        public int recaptureCooldownMinutes = 15; // за тот же чанк повторно не платим
+        public int baseReward = 3000;           // всей фракции за захват вражеской базы
+        public int baseCooldownMinutes = 30;
+        public int salary = 80;                 // всем игрокам в команде
+        public int salaryMinutes = 5;
         public int taczAmmoCount = 30;
         public int taczAmmoPrice = 60;
         public int attachmentPrice = 250;
         /** Цена брони при price = 0: base + защита² * defense + твёрдость * toughness */
-        public int armorBasePrice = 100;
-        public int armorDefensePrice = 60;
-        public int armorToughnessPrice = 300;
+        public int armorBasePrice = 80;
+        public int armorDefensePrice = 30;
+        public int armorToughnessPrice = 150;
     }
 
     /** Одна строка config/killshop/catalog.json */
@@ -43,6 +53,7 @@ public final class Catalog {
         public int count = 1;
         public int price;
         public boolean enabled = true;
+        public int cooldown;       // минут между покупками на всю фракцию
     }
 
     private static class File {
@@ -61,7 +72,7 @@ public final class Catalog {
     }
 
     public static void reload() {
-        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v8.json");
+        Path path = FMLPaths.CONFIGDIR.get().resolve("killshop").resolve("catalog_v11.json");
         try {
             if (!Files.exists(path)) {
                 Files.createDirectories(path.getParent());
@@ -75,6 +86,15 @@ public final class Catalog {
         } catch (Exception e) {
             System.err.println("[killshop] Ошибка в catalog_v5.json: " + e);
             if (file == null) file = new File();
+        }
+    }
+
+    public static int cooldown(String key) {
+        int slash = key.indexOf('/');
+        try {
+            return file.items.get(Integer.parseInt(key.substring(0, slash))).cooldown;
+        } catch (Exception e) {
+            return 0; // патроны и обвесы без задержки
         }
     }
 

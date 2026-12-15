@@ -22,10 +22,20 @@ import java.util.Map;
 public final class ServerEvents {
     private static Map<Long, Integer> lastOwners;
     private static int ticks;
+    /** ключ события -> тик, до которого повторная награда не выдаётся */
+    private static final Map<String, Long> recent = new HashMap<>();
+
+    private static boolean firstTime(MinecraftServer server, String key, int minutes) {
+        long now = server.overworld().getGameTime();
+        if (recent.getOrDefault(key, 0L) > now) return false;
+        recent.put(key, now + minutes * 1200L);
+        return true;
+    }
 
     @SubscribeEvent
     public static void started(ServerStartedEvent event) {
         lastOwners = null;
+        recent.clear();
         Catalog.reload();
     }
 
@@ -36,7 +46,14 @@ public final class ServerEvents {
         int a = Bridge.team(killer.server, killer.getUUID());
         int b = Bridge.team(victim.server, victim.getUUID());
         if (a < 0 || b < 0 || a == b) return;
-        reward(killer, Catalog.settings().killReward, "за врага");
+        Catalog.Settings s = Catalog.settings();
+        boolean fresh = firstTime(killer.server, "kill:" + killer.getUUID() + victim.getUUID(), s.repeatKillMinutes);
+        int share = fresh ? s.killTeamShare : Math.max(0, s.repeatKillReward / 5);
+        for (ServerPlayer p : killer.server.getPlayerList().getPlayers()) {
+            if (p == killer || Bridge.team(p.server, p.getUUID()) != a) continue;
+            reward(p, share, "за убийство союзника");
+        }
+        reward(killer, fresh ? s.killReward : s.repeatKillReward, "за врага");
     }
 
     /** Раз в секунду смотрим, какие чанки сменили владельца, и платим тем, кто в них стоит. */
@@ -45,18 +62,49 @@ public final class ServerEvents {
         if (event.phase != TickEvent.Phase.END || ++ticks % 20 != 0) return;
         MinecraftServer server = event.getServer();
         Map<Long, Integer> now = new HashMap<>(Bridge.owners(server));
-        if (lastOwners != null) {
+        Catalog.Settings s = Catalog.settings();
+        if (s.salaryMinutes > 0 && ticks % (s.salaryMinutes * 1200) == 0) {
             for (ServerPlayer p : server.getPlayerList().getPlayers()) {
-                if (p.level().dimension() != Level.OVERWORLD || !p.isAlive() || p.isSpectator()) continue;
-                // Ключ такой же, как у Kill Counter (ChunkKey.of): X в старших битах, Z в младших.
-                ChunkPos pos = new ChunkPos(p.blockPosition());
-                long chunk = ((long) pos.x << 32) | (pos.z & 0xFFFFFFFFL);
-                Integer owner = now.get(chunk);
-                if (owner == null || owner.equals(lastOwners.get(chunk))) continue;
-                if (owner == Bridge.team(server, p.getUUID())) reward(p, Catalog.settings().captureReward, "за захват");
+                if (Bridge.team(server, p.getUUID()) >= 0) reward(p, s.salary, "жалованье");
             }
         }
+        if (lastOwners != null) {
+            payBases(server, now, s);
+            payChunks(server, now, s);
+        }
         lastOwners = now;
+    }
+
+    /** Вражеская база сменила владельца: награда всей фракции, где бы игроки ни стояли. */
+    private static void payBases(MinecraftServer server, Map<Long, Integer> now, Catalog.Settings s) {
+        Bridge.bases(server).forEach((chunk, home) -> {
+            Integer owner = now.get(chunk);
+            if (owner == null || owner.equals(home) || owner.equals(lastOwners.get(chunk))) return;
+            if (!firstTime(server, "base:" + owner + ":" + chunk, s.baseCooldownMinutes)) return;
+            for (ServerPlayer p : server.getPlayerList().getPlayers()) {
+                if (Bridge.team(server, p.getUUID()) == owner) reward(p, s.baseReward, "за захват базы");
+            }
+        });
+    }
+
+    /** Чанк перешёл к команде: платим всем её игрокам, стоявшим в чанке ещё и добавку. */
+    private static void payChunks(MinecraftServer server, Map<Long, Integer> now, Catalog.Settings s) {
+        Map<Long, Integer> bases = Bridge.bases(server);
+        now.forEach((chunk, owner) -> {
+            if (owner.equals(lastOwners.get(chunk)) || bases.containsKey(chunk)) return;
+            boolean enemy = lastOwners.get(chunk) != null;
+            if (!firstTime(server, "chunk:" + owner + ":" + chunk, s.recaptureCooldownMinutes)) return;
+            for (ServerPlayer p : server.getPlayerList().getPlayers()) {
+                if (Bridge.team(server, p.getUUID()) != owner) continue;
+                boolean standing = false;
+                if (p.level().dimension() == Level.OVERWORLD && p.isAlive() && !p.isSpectator()) {
+                    // Ключ такой же, как у Kill Counter (ChunkKey.of): X в старших битах, Z в младших.
+                    ChunkPos pos = new ChunkPos(p.blockPosition());
+                    standing = ((((long) pos.x) << 32) | (pos.z & 0xFFFFFFFFL)) == chunk;
+                }
+                reward(p, (enemy ? s.captureEnemyReward : s.captureReward) + (standing ? s.captureStandingBonus : 0), enemy ? "за отбитый чанк" : "за захват чанка");
+            }
+        });
     }
 
     private static void reward(ServerPlayer p, int amount, String why) {
@@ -83,6 +131,7 @@ public final class ServerEvents {
                         .then(Commands.argument("players", EntityArgument.players()).executes(c -> {
                             var players = EntityArgument.getPlayers(c, "players");
                             for (ServerPlayer p : players) Wallet.get(p.server).reset(p.getUUID());
+                            Wallet.get(c.getSource().getServer()).clearCooldowns();
                             c.getSource().sendSuccess(() -> Component.literal("Баланс сброшен на "
                                     + Catalog.settings().startBalance + ", игроков: " + players.size()), true);
                             return players.size();

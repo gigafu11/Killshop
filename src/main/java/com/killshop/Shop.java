@@ -10,16 +10,24 @@ public final class Shop {
         Catalog.Offer offer = Catalog.offers(team).get(key);
         Wallet wallet = Wallet.get(player.server);
         String message;
+        int minutes = offer == null ? 0 : Catalog.cooldown(key);
+        // Ключ задержки: фракция + сам товар
+        String cooldownKey = offer == null ? "" : team + ":" + key.substring(key.indexOf('/') + 1);
+        long now = player.server.overworld().getGameTime();
+        long wait = wallet.cooldownEnd(cooldownKey) - now;
         if (!player.isAlive() || player.isSpectator()) {
             message = "§cСейчас покупать нельзя";
         } else if (offer == null) {
             message = "§cТовар недоступен";
+        } else if (minutes > 0 && wait > 0) {
+            message = "§cСнова для вашей фракции через " + (wait / 1200 + 1) + " мин";
         } else if (wallet.balance(player.getUUID()) < offer.price()) {
             message = "§cНедостаточно монет";
         } else if (!fits(player, offer.stack(), offer.count())) {
             message = "§cНет места в инвентаре";
         } else {
             wallet.add(player.getUUID(), -offer.price());
+            if (minutes > 0) wallet.setCooldown(cooldownKey, now + minutes * 1200L);
             int left = offer.count();
             while (left > 0) {
                 ItemStack part = offer.stack().copy();
